@@ -1,14 +1,266 @@
 {
- "updated": "2026-12-06T12:25:12+00:00",
+ "updated": "2026-12-06T20:49:28+00:00",
  "items": [
   {
-   "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
-   "at": "2026-12-06T11:50:04+00:00",
+   "title": "Kirinyaga CHPs urged to step up preventive healthcare, early detection",
+   "url": "https://www.kbc.co.ke/kirinyaga-chps-urged-to-step-up-preventive-healthcare-early-detection/",
+   "at": "2026-12-06T19:58:37+00:00",
+   "source": "KBC",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
+   "at": "2026-12-06T19:50:15+00:00",
    "source": "Al Jazeera",
    "tier": 2,
    "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+   "at": "2026-12-06T19:37:35+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Schumer’s victory: The Establishment Strikes Back",
+   "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/6/schumers-victory-the-establishment-strikes-back?traffic_source=rss",
+   "at": "2026-12-06T19:30:25+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+   "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+   "at": "2026-12-06T19:28:45+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Flash floods tear through villages in Indonesia’s Aceh",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
+   "at": "2026-12-06T18:48:24+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
+   "url": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
+   "at": "2026-12-06T18:38:57+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Why are right-wing parties winning more votes in Europe?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
+   "at": "2026-12-06T18:25:05+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Eight Agape gospel band members killed in Tanzania road crash",
+   "url": "https://www.kbc.co.ke/eight-agape-gospel-band-members-killed-in-tanzania-road-crash/",
+   "at": "2026-12-06T18:21:50+00:00",
+   "source": "KBC",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Iran grants women motorcycle licences, requires hijab",
+   "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
+   "at": "2026-12-06T18:00:11+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Ruto urges Mt Kenya residents to protect development gains",
+   "url": "https://capitalfm.africa/ruto-urges-mt-kenya-residents-to-protect-development-gains/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "at": "2026-12-06T17:28:00+00:00",
+   "source": "Capital FM",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
+   "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
+   "at": "2026-12-06T16:49:47+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Top 10 MPs Account for 27pc of National Assembly Speeches",
+   "url": "https://capitalfm.africa/top-10-mps-account-for-27pc-of-national-assembly-speeches/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "at": "2026-12-06T16:46:00+00:00",
+   "source": "Capital FM",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Commission says Manchester City officials misled inquiry into club finances",
+   "url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
+   "at": "2026-12-06T16:43:23+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Iran’s ski resort where you can hit the slopes before work",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
+   "at": "2026-12-06T16:40:45+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
+   "at": "2026-12-06T16:35:09+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "One killed, 28 wounded in Somalia clashes",
+   "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
+   "at": "2026-12-06T16:31:45+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "“Mt Kenya residents will not be duped again,” Nyoro tells Ruto",
+   "url": "https://capitalfm.africa/mt-kenya-residents-will-not-be-duped-again-nyoro-tells-ruto/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "at": "2026-12-06T16:24:25+00:00",
+   "source": "Capital FM",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Clerics warn Homa Bay politicians against hiring goons to cause violence",
+   "url": "https://www.standardmedia.co.ke/article/2001563776/clerics-warn-homa-bay-politicians-against-hiring-goons-to-cause-violence",
+   "at": "2026-12-06T16:18:44+00:00",
+   "source": "The Standard",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Jerusalem Daily: Eisenkot poised to announce government",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
+   "at": "2026-12-06T16:06:46+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
+   "at": "2026-12-06T15:49:09+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Artisanal miners warned to adhere to regulations",
+   "url": "https://capitalfm.africa/artisanal-miners-warned-to-adhere-to-regulations/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "at": "2026-12-06T15:44:00+00:00",
+   "source": "Capital FM",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Ruto challenges opposition to outline its agenda ahead of 2027 polls",
+   "url": "https://www.kbc.co.ke/ruto-challenges-opposition-to-outline-its-agenda-ahead-of-2027-polls/",
+   "at": "2026-12-06T14:31:02+00:00",
+   "source": "KBC",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Ruto issues Ksh336M to clear coffee farmers’ debts",
+   "url": "https://www.kbc.co.ke/ruto-issues-ksh336m-to-clear-coffee-farmers-debts/",
+   "at": "2026-12-06T14:27:08+00:00",
+   "source": "KBC",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "PS Omollo calls for safer mining in Bondo following girl’s death",
+   "url": "https://www.kbc.co.ke/ps-omollo-calls-for-safer-mining-in-bondo-following-girls-death/",
+   "at": "2026-12-06T14:02:09+00:00",
+   "source": "KBC",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "IGAD opens business forum to boost regional trade, investment",
+   "url": "https://www.kbc.co.ke/igad-opens-business-forum-to-boost-regional-trade-investment/",
+   "at": "2026-12-06T13:20:30+00:00",
+   "source": "KBC",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Gachagua Reject Zoning, Says DCP Will Field Candidates Countrywide",
+   "url": "https://capitalfm.africa/gachagua-reject-zoning-says-dcp-will-field-candidates-countrywide/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "at": "2026-12-06T13:04:00+00:00",
+   "source": "Capital FM",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Gachagua Urges PCEA Delegates to Elect Vocal Church Moderator",
+   "url": "https://capitalfm.africa/gachagua-urges-pcea-delegates-to-elect-vocal-church-moderator/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "at": "2026-12-06T12:36:08+00:00",
+   "source": "Capital FM",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Gachagua petitions Ruto, Joho to Reopen Juja Quarries",
+   "url": "https://capitalfm.africa/gachagua-petitions-ruto-joho-to-reopen-juja-quarries/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "at": "2026-12-06T12:15:00+00:00",
+   "source": "Capital FM",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Women MPs Sponsored 26 Bills as Parliament Passed 72 Laws between 2024-26",
@@ -17,61 +269,61 @@
    "source": "Capital FM",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
-   "title": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
-   "url": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss",
-   "at": "2026-12-06T11:33:05+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "title": "Isuzu East Africa plants 3,000 mangroves, distributes 2,000 fruit seedlings in Mwamdudu",
+   "url": "https://www.kenyanews.go.ke/isuzu-east-africa-plants-3000-mangroves-distributes-2000-fruit-seedlings-in-mwamdudu/",
+   "at": "2026-12-06T11:24:18+00:00",
+   "source": "Kenya News Agency",
+   "tier": 1,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
-   "title": "Ruto urges church to pray for government, opposition leaders",
-   "url": "https://www.standardmedia.co.ke/article/2001563749/ruto-urges-church-to-pray-for-government-opposition-leaders",
-   "at": "2026-12-06T11:05:00+00:00",
-   "source": "The Standard",
+   "title": "Research offers hope to Laikipia pastoralists battling invasive cactus",
+   "url": "https://www.kenyanews.go.ke/research-offers-hope-to-laikipia-pastoralists-battling-invasive-cactus/",
+   "at": "2026-12-06T11:14:54+00:00",
+   "source": "Kenya News Agency",
+   "tier": 1,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "Thirty-Seven-year-old Khasoko tournament eyes next generation of national football stars",
+   "url": "https://www.kenyanews.go.ke/thirty-seven-year-old-khasoko-tournament-eyes-next-generation-of-national-football-stars/",
+   "at": "2026-12-06T11:03:44+00:00",
+   "source": "Kenya News Agency",
+   "tier": 1,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
+  },
+  {
+   "title": "‘Chicago Med’ star, Marlyne Barrett, dead at 48",
+   "url": "https://www.kbc.co.ke/chicago-med-star-marlyne-barrett-dead-at-48/",
+   "at": "2026-12-06T11:03:24+00:00",
+   "source": "KBC",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
-   "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
-   "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
-   "at": "2026-12-06T10:52:20+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "title": "Leaders demand action on Mt Elgon teen pregnancies as First Lady pledges Sh1m",
+   "url": "https://www.kenyanews.go.ke/leaders-demand-action-on-mt-elgon-teen-pregnancies-as-first-lady-pledges-sh1m/",
+   "at": "2026-12-06T11:00:08+00:00",
+   "source": "Kenya News Agency",
+   "tier": 1,
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
-   "title": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
-   "url": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
-   "at": "2026-12-06T10:30:54+00:00",
-   "source": "Al Jazeera",
+   "title": "Kindiki pledges loyalty to Ruto while dismissing talk of rift in Kenya Kwanza",
+   "url": "https://capitalfm.africa/kindiki-pledges-loyalty-to-ruto-while-dismissing-talk-of-rift-in-kenya-kwanza/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "at": "2026-12-06T11:00:00+00:00",
+   "source": "Capital FM",
    "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
-   "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
-   "at": "2026-12-06T10:25:33+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
-   "at": "2026-12-06T10:23:58+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "geo": "kenya",
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Ruto announces 20,000 additional teacher jobs in December, targets BOM teachers",
@@ -80,70 +332,7 @@
    "source": "Capital FM",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Poor Public Participation, Senate Exclusion Blamed for Unconstitutional Laws",
-   "url": "https://capitalfm.africa/poor-public-participation-senate-exclusion-blamed-for-unconstitutional-laws/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "at": "2026-12-06T10:07:26+00:00",
-   "source": "Capital FM",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
-   "url": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
-   "at": "2026-12-06T09:54:37+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Young Diplomats to Showcase Kenya’s Foreign Policy Work",
-   "url": "https://capitalfm.africa/young-diplomats-to-showcase-kenyas-foreign-policy-work/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "at": "2026-12-06T09:32:03+00:00",
-   "source": "Capital FM",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
-   "url": "https://www.aljazeera.com/sports/2026/12/6/canada-women-crowned-concacaf-champions-with-3-1-win-over-jamaica?traffic_source=rss",
-   "at": "2026-12-06T09:23:33+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Kitengela children receive specialist skin checks in clinic outreach",
-   "url": "https://capitalfm.africa/kitengela-children-receive-specialist-skin-checks-in-clinic-outreach/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "at": "2026-12-06T09:19:07+00:00",
-   "source": "Capital FM",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
-   "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
-   "at": "2026-12-06T09:16:37+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
-   "at": "2026-12-06T09:03:59+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "'Cutting contact with my family was devastating, but I found peace'",
@@ -152,7 +341,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Concerns over high cases of early pregnancies, GBV in Yatta",
@@ -161,43 +350,7 @@
    "source": "KBC",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "‘They know it’s racist’: Netherlands’ Black Pete tradition on its way out",
-   "url": "https://www.aljazeera.com/features/2026/12/6/they-know-its-racist-netherlands-black-pete-tradition-on-its-way-out?traffic_source=rss",
-   "at": "2026-12-06T08:28:15+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "David Benavidez stops Michal Cieslak to win WBC cruiserweight belt",
-   "url": "https://www.aljazeera.com/sports/2026/12/6/david-benavidez-stops-michal-cieslak-to-win-wbc-cruiserweight-belt?traffic_source=rss",
-   "at": "2026-12-06T08:14:56+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss",
-   "at": "2026-12-06T08:08:14+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Mzalendo survey sounds alarm over limited transparency in Parliamentary voting",
-   "url": "https://capitalfm.africa/mzalendo-survey-sounds-alarm-over-limited-transparency-in-parliamentary-voting/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "at": "2026-12-06T08:05:33+00:00",
-   "source": "Capital FM",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Kenyan teams crowned Africa Lacrosse champions to qualify for 2027 World Championships",
@@ -206,7 +359,7 @@
    "source": "KBC",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "WHO Chief calls for stronger road safety measures",
@@ -215,124 +368,7 @@
    "source": "KBC",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
-   "url": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
-   "at": "2026-12-06T07:15:07+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Israeli settlers are targeting West Bank workers to cripple civilian life",
-   "url": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
-   "at": "2026-12-06T07:14:50+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Njoki Ndung’u Reflects on 15 Years at Supreme Court as She Prepares for ICC Role",
-   "url": "https://capitalfm.africa/njoki-ndungu-reflects-on-15-years-at-supreme-court-as-she-prepares-for-icc-role/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "at": "2026-12-06T06:30:00+00:00",
-   "source": "Capital FM",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Union of Arts and Culture journalists pay tribute to Jose Chameleone",
-   "url": "https://www.kbc.co.ke/union-of-arts-and-culture-journalists-pay-tribute-to-jose-chameleone/",
-   "at": "2026-12-06T06:00:16+00:00",
-   "source": "KBC",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "China removes 500,000 microdramas in AI-Fueled content crackdown",
-   "url": "https://www.kbc.co.ke/china-removes-500000-microdramas-in-ai-fueled-content-crackdown/",
-   "at": "2026-12-06T05:14:48+00:00",
-   "source": "KBC",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Trump posthumously pardons jazz legend Billie Holiday",
-   "url": "https://www.kbc.co.ke/trump-posthumously-pardons-jazz-legend-billie-holiday/",
-   "at": "2026-12-06T05:10:08+00:00",
-   "source": "KBC",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Kindiki reaffirms Govt commitment to uphold justice, rule and order",
-   "url": "https://capitalfm.africa/kindiki-reaffirms-govt-commitment-to-uphold-justice-rule-and-order/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "at": "2026-12-06T04:07:00+00:00",
-   "source": "Capital FM",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Two Arrested Over KSh 295 Million Eastleigh, Runda Land Fraud Cases",
-   "url": "https://capitalfm.africa/two-arrested-over-ksh-295-million-eastleigh-runda-land-fraud-cases/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "at": "2026-12-06T03:25:00+00:00",
-   "source": "Capital FM",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "DCI arrests two suspects in land fraud cases involving Ksh295M",
-   "url": "https://www.kbc.co.ke/dci-arrests-two-suspects-in-land-fraud-cases-involving-ksh295m/",
-   "at": "2026-12-06T03:05:03+00:00",
-   "source": "KBC",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Gideon Moi Holds Talks with Ex-Ghana President and UK Tory’s Patel at Washington Forum",
-   "url": "https://capitalfm.africa/gideon-moi-holds-talks-with-ex-ghana-president-and-uk-torys-patel-at-washington-forum/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "at": "2026-12-06T02:58:00+00:00",
-   "source": "Capital FM",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Inside Swiss Communications Group, it’s African business interests and Securiport coverage",
-   "url": "https://www.kbc.co.ke/inside-swiss-communications-group-its-african-business-interests-and-securiport-coverage/",
-   "at": "2026-12-06T01:09:08+00:00",
-   "source": "KBC",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Bett cruises to Chepsaita 10km victory",
-   "url": "https://www.kbc.co.ke/bett-cruises-to-chepsaita-10km-victory/",
-   "at": "2026-12-05T20:37:59+00:00",
-   "source": "KBC",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "4,700 Youth Graduate from Machakos Empowerment Programme",
-   "url": "https://www.kenyanews.go.ke/4700-youth-graduate-from-machakos-empowerment-programme/",
-   "at": "2026-12-05T18:36:53+00:00",
-   "source": "Kenya News Agency",
-   "tier": 1,
-   "geo": "kenya",
-   "seen": "2026-12-06T03:26:28+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Gachagua questions Mudavadi's expanded Executive Office role",
@@ -341,43 +377,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "Uganda’s Chekwemoi reclaims 10km Chepsaita title",
-   "url": "https://www.kbc.co.ke/ugandas-chekwemoi-reclaims-10km-chepsaita-title/",
-   "at": "2026-12-05T15:18:10+00:00",
-   "source": "KBC",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
-  },
-  {
-   "title": "DTB unveils premium Mastercard to attract affluent customers",
-   "url": "https://www.kenyanews.go.ke/dtb-unveils-premium-mastercard-to-attract-affluent-customers/",
-   "at": "2026-12-05T14:20:57+00:00",
-   "source": "Kenya News Agency",
-   "tier": 1,
-   "geo": "kenya",
-   "seen": "2026-12-06T03:26:28+00:00"
-  },
-  {
-   "title": "Kenya, France partner to boost forest fire management",
-   "url": "https://www.kenyanews.go.ke/kenya-france-partner-to-boost-forest-fire-management/",
-   "at": "2026-12-05T14:19:15+00:00",
-   "source": "Kenya News Agency",
-   "tier": 1,
-   "geo": "kenya",
-   "seen": "2026-12-06T03:26:28+00:00"
-  },
-  {
-   "title": "Moringa graduates 1,595 with leaders calling for homegrown AI innovation",
-   "url": "https://www.kenyanews.go.ke/moringa-graduates-1595-with-leaders-calling-for-homegrown-ai-innovation/",
-   "at": "2026-12-05T14:16:23+00:00",
-   "source": "Kenya News Agency",
-   "tier": 1,
-   "geo": "kenya",
-   "seen": "2026-12-06T03:26:28+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
@@ -386,7 +386,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -395,7 +395,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
@@ -404,7 +404,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Sifuna breaks silence on Miru Systems tender",
@@ -413,7 +413,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
@@ -422,7 +422,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Young Africans increasingly keen to study and work in China, report shows",
@@ -431,7 +431,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
@@ -440,7 +440,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
@@ -449,7 +449,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
@@ -458,7 +458,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Kindiki tells off leaders eyeing running mate post",
@@ -467,7 +467,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Malawi motorists spend days in queues as shortages drive up prices",
@@ -476,7 +476,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Ruto warns North Rift residents against banditry, possessing illegal firearms",
@@ -485,7 +485,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Why a campaign for children to pray at dawn is causing stir in Algeria",
@@ -494,7 +494,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
@@ -503,7 +503,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "ODM rejects Gachagua's claims that the party is dead",
@@ -512,7 +512,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
@@ -521,7 +521,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
@@ -530,7 +530,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Matiang'i faults Ruto over ballooning State House budget",
@@ -539,7 +539,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
@@ -548,7 +548,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Why are Coast hotels empty while Kenya's tourism numbers climb?",
@@ -557,7 +557,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Nigeria's acting legend who was loved across Africa and beyond",
@@ -566,7 +566,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Martha Karua: I am running for president in 2027",
@@ -575,7 +575,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "UK police ruined my life, says Kenyan man wrongly convicted over attack on British couple",
@@ -584,7 +584,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Wamalwa ousts Natembeya, Savula as DAP-K deputy leaders",
@@ -593,7 +593,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
@@ -602,7 +602,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
@@ -611,7 +611,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Wetang'ula orders CCTV review as Sabina Chege renews missing phone",
@@ -620,7 +620,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -629,7 +629,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Ledama Ole Kina court battle over Sh1.2m dispute takes new turn",
@@ -638,7 +638,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Ruto backs Didmus Barasa for Bungoma governor in 2027",
@@ -647,7 +647,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Shun leaders inciting you to cause chaos, PS Omollo tells youth",
@@ -656,7 +656,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Narok Senator under fire after threatening to shoot auctioneers in Sh1.2m dispute",
@@ -665,7 +665,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Federal Reserve announces College Fed Challenge winners",
@@ -674,7 +674,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
@@ -683,7 +683,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
@@ -692,7 +692,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
@@ -701,7 +701,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Agencies extend comment period for proposed third-party risk management guidance",
@@ -710,7 +710,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
@@ -719,7 +719,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
@@ -728,7 +728,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
@@ -737,7 +737,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
@@ -746,7 +746,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   },
   {
    "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
@@ -755,7 +755,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-06T12:25:12+00:00"
+   "seen": "2026-12-06T20:49:28+00:00"
   }
  ]
 }
