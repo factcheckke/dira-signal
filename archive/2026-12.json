@@ -2,6 +2,465 @@
 "month": "2026-12",
 "items": [
 {
+"title": "Saudi Arabia pledges continued humanitarian support for Kenya",
+"url": "https://www.kbc.co.ke/saudi-arabia-pledges-continued-humanitarian-support-for-kenya/",
+"at": "2026-12-08T22:19:48+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Beijing residents react to NYC subway killing of Chinese immigrant",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
+"at": "2026-12-08T21:27:41+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+"url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
+"at": "2026-12-08T21:09:23+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "French government faces no-confidence vote over budget provision",
+"url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
+"at": "2026-12-08T21:03:36+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Ruto's Mt Kenya tour: From packed rallies to paid crowds and protests",
+"url": "https://www.standardmedia.co.ke/article/2001563903/ruto-s-mt-kenya-tour-from-packed-rallies-to-paid-crowds-and-protests",
+"at": "2026-12-08T21:00:00+00:00",
+"source": "The Standard",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
+"url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
+"at": "2026-12-08T20:33:18+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
+"at": "2026-12-08T20:32:03+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+"url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
+"at": "2026-12-08T20:29:18+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Jewish student disrupts AfD vote in German state parliament",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss",
+"at": "2026-12-08T20:20:39+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
+"url": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
+"at": "2026-12-08T19:51:10+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "What are Trump’s third-country deportations, and are they legal?",
+"url": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss",
+"at": "2026-12-08T19:39:18+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Syrians celebrate two years since ouster of Assad dynasty",
+"url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+"at": "2026-12-08T19:08:48+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "US surveillance agency pledges to work with AI firms against foreign actors",
+"url": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
+"at": "2026-12-08T19:06:37+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Arsenal vs Real Madrid: Champions League – Teams, predictions, lineups, TV",
+"url": "https://www.aljazeera.com/sports/2026/12/8/arsenal-vs-real-madrid-champions-league-teams-predictions-lineups-tv?traffic_source=rss",
+"at": "2026-12-08T19:03:05+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
+"url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
+"at": "2026-12-08T18:41:49+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
+"at": "2026-12-08T18:21:33+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "US government accuses executive of diverting Nvidia AI chips to China",
+"url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
+"at": "2026-12-08T18:20:45+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Pakistan’s desert communities face a deepening climate crisis",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pakistans-desert-communities-face-a-deepening-climate-crisis?traffic_source=rss",
+"at": "2026-12-08T18:09:05+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Convicted murderer escapes Belgian prison dressed as her daughter",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss",
+"at": "2026-12-08T17:41:26+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "KPC completes Kenya’s first commercial crude oil consignment",
+"url": "https://www.kbc.co.ke/kpc-completes-kenyas-first-commercial-crude-oil-consignment/",
+"at": "2026-12-08T17:34:13+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "AOC announces Senate bid, forgoing campaign for president",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss",
+"at": "2026-12-08T17:18:57+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "China and Russia pledge closer security ties at Beijing talks",
+"url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss",
+"at": "2026-12-08T17:06:10+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Delegation visits Biosafety Authority, familiarize with regulatory framework",
+"url": "https://www.kenyanews.go.ke/delegation-visits-biosafety-authority-familiarize-with-regulatory-framework/",
+"at": "2026-12-08T16:59:40+00:00",
+"source": "Kenya News Agency",
+"tier": 1,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Barcelona vs Manchester City LIVE: UEFA Champions League",
+"url": "https://www.aljazeera.com/sports/liveblog/2026/12/8/barcelona-vs-manchester-city-live-uefa-champions?traffic_source=rss",
+"at": "2026-12-08T16:59:15+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Waiguru rallies Kirinyaga behind Ruto, as farmers receive Ksh314M coffee debt waiver",
+"url": "https://www.kbc.co.ke/waiguru-rallies-kirinyaga-behind-ruto-as-farmers-receive-ksh-314m-coffee-debt-waiver/",
+"at": "2026-12-08T16:58:40+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+"url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss",
+"at": "2026-12-08T16:53:12+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "CJ advocates reforms to align Criminal Justice Laws with Constitution",
+"url": "https://www.kenyanews.go.ke/cj-advocates-reforms-to-align-criminal-justice-laws-with-constitution/",
+"at": "2026-12-08T16:45:10+00:00",
+"source": "Kenya News Agency",
+"tier": 1,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Calls to protect wildlife assets as 65% of species record stock decline",
+"url": "https://www.kbc.co.ke/calls-to-protect-wildlife-assets-as-65-of-species-record-stock-decline/",
+"at": "2026-12-08T16:44:38+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Murkomen warns police against excessive force in Kerio Valley disarmament",
+"url": "https://capitalfm.africa/murkomen-warns-police-against-excessive-force-in-kerio-valley-disarmament/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-08T16:42:08+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "How much will Lebanon pay for Hezbollah’s gamble?",
+"url": "https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss",
+"at": "2026-12-08T16:31:53+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Inside one family’s fight against the US’s third-country deportations",
+"url": "https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss",
+"at": "2026-12-08T16:27:52+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "KBC cuts losses by 66pc amid ongoing reforms",
+"url": "https://www.kbc.co.ke/kbc-operating-under-tight-budgets/",
+"at": "2026-12-08T16:25:58+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "‘Drowning in debt’: Two British sisters see little hope after university",
+"url": "https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss",
+"at": "2026-12-08T16:12:51+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "France’s Macron announces major nuclear energy expansion",
+"url": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss",
+"at": "2026-12-08T16:08:45+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "IEBC: Why court petitions could derail 2027 polls preparations",
+"url": "https://www.standardmedia.co.ke/article/2001563910/iebc-why-court-petitions-could-derail-2027-polls-preparations",
+"at": "2026-12-08T16:07:14+00:00",
+"source": "The Standard",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "IEBC warns court petitions could disrupt 2027 election preparations",
+"url": "https://www.kbc.co.ke/give-us-sufficient-space-and-time/",
+"at": "2026-12-08T15:50:59+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Kenya, India sign extradition treaty to strengthen fight against cross-border crime",
+"url": "https://capitalfm.africa/kenya-india-sign-extradition-treaty-to-strengthen-fight-against-cross-border-crime/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-08T15:40:38+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Solio women turn drylands into food-producing farms",
+"url": "https://www.kenyanews.go.ke/solio-women-turn-drylands-into-food-producing-farms/",
+"at": "2026-12-08T15:32:05+00:00",
+"source": "Kenya News Agency",
+"tier": 1,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Kenya eyes Sh5 trillion investment to boost infrastructure development.",
+"url": "https://www.kenyanews.go.ke/kenya-eyes-sh5-trillion-investment-to-boost-infrastructure-development/",
+"at": "2026-12-08T15:29:48+00:00",
+"source": "Kenya News Agency",
+"tier": 1,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Beyond subsistence: The Japanese volunteer helping Homa Bay women rethink farming",
+"url": "https://capitalfm.africa/beyond-subsistence-the-japanese-volunteer-helping-homa-bay-women-rethink-farming/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-08T15:19:40+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Jose Chameleone Receives Seven-Gun Salute as He Is Laid to Rest",
+"url": "https://capitalfm.africa/jose-chameleone-receives-seven-gun-salute-as-he-is-laid-to-rest/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-08T15:10:19+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Ruto unveils development projects as he takes re-election campaign to Mt Kenya",
+"url": "https://www.kbc.co.ke/ruto-unveils-development-projects-as-he-takes-re-election-campaign-to-mt-kenya/",
+"at": "2026-12-08T15:00:51+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Wanjiru unveils K1 party as 2027 Nairobi race takes shape",
+"url": "https://capitalfm.africa/wanjiru-unveils-k1-party-as-2027-nairobi-race-takes-shape/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-08T14:37:48+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Govt to appeal ruling declaring Sh325bn US health deal unconstitutional",
+"url": "https://capitalfm.africa/govt-to-appeal-ruling-declaring-sh325bn-us-health-deal-unconstitutional/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-08T14:25:25+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Mt. Kenya voters are not anyone’s slaves, Ruto to Gachagua",
+"url": "https://www.kbc.co.ke/mt-kenya-voters-are-not-anyones-slaves-ruto-to-gachagua/",
+"at": "2026-12-08T14:02:17+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Over 5,000 Delegates Expected for Nairobi’s UN Internet Governance Forum",
+"url": "https://capitalfm.africa/over-5000-delegates-expected-for-nairobis-un-internet-governance-forum/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-08T13:58:56+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Martinez set to be appointed Algeria head Coach till 2030",
+"url": "https://www.kbc.co.ke/martinez-set-to-be-appointed-algeria-head-coach-till-2030/",
+"at": "2026-12-08T13:30:37+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Murkomen directs police to uphold human rights as they enforce the law",
+"url": "https://www.kbc.co.ke/murkomen-directs-police-to-uphold-human-rights-as-they-enforce-the-law/",
+"at": "2026-12-08T13:15:09+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Lobby group urges uninterrupted HIV, TB and malaria treatment funding",
+"url": "https://capitalfm.africa/lobby-group-urges-uninterrupted-hiv-tb-and-malaria-treatment-funding/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-08T13:00:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "Mother of slain 12-year-old rejects State compensation offer, demands justice",
+"url": "https://capitalfm.africa/mother-of-slain-12-year-old-rejects-state-compensation-offer-demands-justice/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-08T12:16:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
+"title": "High Court declares $2.5bn US health deal unconstitutional",
+"url": "https://capitalfm.africa/high-court-declares-2-5bn-us-health-deal-unconstitutional/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-08T11:35:59+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-08T22:32:47+00:00"
+},
+{
 "title": "UN Water Conference opens with call for urgent action on global water crisis",
 "url": "https://www.kbc.co.ke/un-water-conference-opens-with-call-for-urgent-action-on-global-water-crisis/",
 "at": "2026-12-08T11:16:20+00:00",
