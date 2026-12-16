@@ -2,6 +2,411 @@
 "month": "2026-12",
 "items": [
 {
+"title": "New York AG probes Nvidia board on CEO’s affair",
+"url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+"at": "2026-12-16T19:24:52+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+"at": "2026-12-16T18:53:17+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
+"url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
+"at": "2026-12-16T18:46:44+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+"url": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+"at": "2026-12-16T18:31:27+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+"url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+"at": "2026-12-16T18:30:20+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
+"url": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+"at": "2026-12-16T18:23:42+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
+"at": "2026-12-16T18:22:32+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Travellers risk Christmas flights disruptions as KAWU issues strike notice",
+"url": "https://www.kbc.co.ke/travellers-risk-christmas-flights-disruptions-as-kawu-issues-strike-notice/",
+"at": "2026-12-16T18:17:53+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+"url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+"at": "2026-12-16T17:52:13+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "We will not allow violent politics in Mt Kenya – DP Kindiki",
+"url": "https://www.kbc.co.ke/we-will-not-allow-violent-politics-in-mt-kenya-dp-kindiki/",
+"at": "2026-12-16T17:32:39+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Govt promotes 16,338 police officers, reports 60pc progress in security reforms",
+"url": "https://www.kbc.co.ke/govt-promotes-16338-police-officers-reports-60pc-progress-in-security-reforms/",
+"at": "2026-12-16T17:27:21+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Anyolo urges politicians to down rhetoric ahead of 2027 polls",
+"url": "https://www.kbc.co.ke/anyolo-urges-politicians-to-down-rhetoric-ahead-of-2027-polls/",
+"at": "2026-12-16T17:01:23+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Live: Israeli shelling of UN position in Syria kills four peacekeepers",
+"url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+"at": "2026-12-16T16:20:50+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+"at": "2026-12-16T16:15:23+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "International coalition appeals to church leaders to act on Palestine",
+"url": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
+"at": "2026-12-16T16:14:11+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Israeli forces raid school, detain students in occupied West Bank",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
+"at": "2026-12-16T16:07:43+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "e-Gates to boost border security and ease passenger traffic at JKIA",
+"url": "https://www.kbc.co.ke/e-gates-to-boost-border-security-and-ease-passenger-traffic-at-jkia/",
+"at": "2026-12-16T16:04:42+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "US states seek moratorium on AI development without safeguards",
+"url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
+"at": "2026-12-16T15:55:41+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Beyond politics: Viral moments from this year’s G20 summit",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
+"at": "2026-12-16T15:47:14+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+"url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+"at": "2026-12-16T15:46:04+00:00",
+"source": "BBC Africa",
+"tier": 2,
+"geo": "africa",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "IMF warns Kenya over rising debt and calls for tougher fiscal reforms",
+"url": "https://capitalfm.africa/imf-warns-kenya-over-rising-debt-and-calls-for-tougher-fiscal-reforms/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-16T15:44:04+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
+"at": "2026-12-16T15:42:52+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Government promotes 16,338 police officers in sweeping security reforms",
+"url": "https://capitalfm.africa/government-promotes-16338-police-officers-in-sweeping-security-reforms/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-16T15:39:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Murkomen promises end to double screening for domestic air travellers",
+"url": "https://www.standardmedia.co.ke/article/2001564405/murkomen-promises-end-to-double-screening-for-domestic-air-travellers",
+"at": "2026-12-16T15:31:22+00:00",
+"source": "The Standard",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Gaza families struggle to survive winter as rain floods displacement tents",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
+"at": "2026-12-16T15:29:24+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Khelif empowering a new generation of female boxers",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss",
+"at": "2026-12-16T15:25:20+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
+"url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
+"at": "2026-12-16T14:58:11+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Papuan protesters clash with Indonesian police after deadly riots",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
+"at": "2026-12-16T14:55:08+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Four peacekeepers killed as Israeli fire hits UN post in Syria",
+"url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
+"at": "2026-12-16T14:53:16+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
+"url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
+"at": "2026-12-16T14:50:41+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Government launches five-year ‘Tenga Taka’ campaign to force shift in household waste disposal",
+"url": "https://capitalfm.africa/government-launches-five-year-tenga-taka-campaign-to-force-shift-in-household-waste-disposal/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-16T14:39:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Why has Australia sold half of its gold reserves?",
+"url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
+"at": "2026-12-16T14:34:41+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Some G20 leaders chose not to stay at Trump’s resort: Why that matters",
+"url": "https://www.aljazeera.com/news/2026/12/16/some-g20-leaders-chose-not-to-stay-at-trumps-resort-why-that-matters?traffic_source=rss",
+"at": "2026-12-16T14:34:16+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+"url": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
+"at": "2026-12-16T14:25:59+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Turkiye in talks with Indonesia over S-400 systems, says Erdogan",
+"url": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
+"at": "2026-12-16T14:16:44+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Government plans fivefold increase in NYS recruits’ monthly stipend to Sh10,000",
+"url": "https://capitalfm.africa/government-plans-fivefold-increase-in-nys-recruits-monthly-stipend-to-sh10000/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-16T14:00:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Gachagua’s 2027 presidential bid faces fresh legal hurdle as activist moves to court",
+"url": "https://capitalfm.africa/gachaguas-2027-presidential-bid-faces-fresh-legal-hurdle-as-activist-moves-to-court/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-16T13:16:10+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "AI technology to help advertisers measure audience reach of digital billboards",
+"url": "https://capitalfm.africa/ai-technology-to-help-advertisers-measure-audience-reach-of-digital-billboards/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-16T12:38:57+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Kenya Intensifies Ebola Surveillance Ahead of Dec 23 Outbreak Deadline",
+"url": "https://capitalfm.africa/kenya-intensifies-ebola-surveillance-ahead-of-dec-23-outbreak-deadline/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-16T12:38:13+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "SportPesa unveils Ksh 650 million, 5-year sponsorship for KRU",
+"url": "https://www.kbc.co.ke/sportpesa-unveils-ksh-650-million-5-year-sponsorship-for-kru/",
+"at": "2026-12-16T12:25:47+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Wahome drags MP Betty Maina into Witima Church violence in escalating feud",
+"url": "https://capitalfm.africa/wahome-drags-mp-betty-maina-into-witima-church-violence-in-escalating-feud/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-16T11:47:10+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "SRC gives counties green light to implement doctors’ salary adjustments, pay arrears",
+"url": "https://capitalfm.africa/src-gives-counties-green-light-to-implement-doctors-salary-adjustments-pay-arrears/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-16T11:27:05+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Kenya Fisheries bags public service award for two consecutive clean audits",
+"url": "https://www.kbc.co.ke/kenya-fisheries-bags-public-service-award-for-two-consecutive-clean-audits/",
+"at": "2026-12-16T11:20:46+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "High Court dismisses case challenging Kenya School of Law ATP admission criteria",
+"url": "https://capitalfm.africa/high-court-dismisses-case-challenging-kenya-school-of-law-atp-admission-criteria/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-16T11:12:18+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
+"title": "Kenya exits key ATU position, urges common position on AI governance",
+"url": "https://www.kbc.co.ke/kenya-exits-key-atu-position-urges-common-position-on-ai-governance/",
+"at": "2026-12-16T10:20:53+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
+},
+{
 "title": "TIFA: Lack of IDs, Time and Political Apathy Keep Kenyans Off Voter Register",
 "url": "https://capitalfm.africa/tifa-lack-of-ids-time-and-political-apathy-keep-kenyans-off-voter-register/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
 "at": "2026-12-16T09:48:55+00:00",
@@ -36,6 +441,15 @@
 "tier": 2,
 "geo": "world",
 "seen": "2026-12-16T09:52:33+00:00"
+},
+{
+"title": "Konshens lands in Kenya ahead of concert",
+"url": "https://www.kbc.co.ke/konshens-lands-in-kenya-ahead-of-concert/",
+"at": "2026-12-16T09:39:27+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
 },
 {
 "title": "JKIA introduces e-gates to cut immigration clearance to 30 seconds",
@@ -99,6 +513,15 @@
 "tier": 2,
 "geo": "kenya",
 "seen": "2026-12-16T09:52:33+00:00"
+},
+{
+"title": "PS Omollo underscores role of technology in strengthening airport, border security",
+"url": "https://www.kbc.co.ke/ps-omollo-underscores-role-of-technology-in-strengthening-airport-border-security/",
+"at": "2026-12-16T08:51:20+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-16T19:47:13+00:00"
 },
 {
 "title": "New COVID-19 Variant PJ.2.1 Detected in 24 Countries as Health Officials Monitor Spread",
