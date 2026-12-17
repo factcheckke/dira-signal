@@ -1,6 +1,330 @@
 {
- "updated": "2026-12-17T14:27:36+00:00",
+ "updated": "2026-12-17T19:13:26+00:00",
  "items": [
+  {
+   "title": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
+   "url": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
+   "at": "2026-12-17T18:28:15+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Qatar grant aims to ease Gaza’s fuel crisis",
+   "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+   "at": "2026-12-17T18:17:15+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Why did Donald Trump veto the Epstein files transparency bill?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
+   "at": "2026-12-17T18:09:44+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
+   "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
+   "at": "2026-12-17T18:07:28+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-17T17:46:04+00:00",
+   "source": "BBC Africa",
+   "tier": 2,
+   "geo": "africa",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+   "at": "2026-12-17T17:37:09+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+   "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+   "at": "2026-12-17T16:51:48+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
+   "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
+   "at": "2026-12-17T16:50:34+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Landslide in Peru’s Andean region kills at least 13",
+   "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
+   "at": "2026-12-17T16:43:08+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
+   "at": "2026-12-17T16:42:17+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
+   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-17T16:38:34+00:00",
+   "source": "BBC Africa",
+   "tier": 2,
+   "geo": "africa",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Chinese Investors Explore Industrial Investment Opportunities in Kenya",
+   "url": "https://www.kenyanews.go.ke/chinese-investors-explore-industrial-investment-opportunities-in-kenya/",
+   "at": "2026-12-17T16:27:39+00:00",
+   "source": "Kenya News Agency",
+   "tier": 1,
+   "geo": "kenya",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Democrats vow to override Trump’s veto of Epstein files bill",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
+   "at": "2026-12-17T16:27:32+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "High-level Kenyan delegation in China for infrastructure and AI talks",
+   "url": "https://www.kbc.co.ke/high-level-kenyan-delegation-in-china-for-infrastructure-and-ai-talks/",
+   "at": "2026-12-17T16:27:19+00:00",
+   "source": "KBC",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "PS Isaboke honored with CBS, 2 Gold Awards for distinguished public service",
+   "url": "https://www.kenyanews.go.ke/ps-isaboke-honored-with-cbs-2-gold-awards-for-distinguished-public-service/",
+   "at": "2026-12-17T16:25:11+00:00",
+   "source": "Kenya News Agency",
+   "tier": 1,
+   "geo": "kenya",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Morocco’s government approve measures for hosting 2030 FIFA World Cup",
+   "url": "https://www.kbc.co.ke/moroccos-government-approve-measures-for-hosting-2030-fifa-world-cup/",
+   "at": "2026-12-17T16:23:30+00:00",
+   "source": "KBC",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Former Kosovo prime minister slaps lawmaker in parliament",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss",
+   "at": "2026-12-17T16:16:57+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Kindiki says coffee farmers now earn highest prices in decades after reforms",
+   "url": "https://capitalfm.africa/kindiki-says-coffee-farmers-now-earn-highest-prices-in-decades-after-reforms/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "at": "2026-12-17T16:10:00+00:00",
+   "source": "Capital FM",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Uganda, Kenya innovators win climate awards with solutions for farmers, flood-prone communities",
+   "url": "https://capitalfm.africa/uganda-kenya-innovators-win-climate-awards-with-solutions-for-farmers-flood-prone-communities/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "at": "2026-12-17T16:03:46+00:00",
+   "source": "Capital FM",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "at": "2026-12-17T16:00:00+00:00",
+   "source": "US Federal Reserve",
+   "tier": 1,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "at": "2026-12-17T16:00:00+00:00",
+   "source": "US Federal Reserve",
+   "tier": 1,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Climate experts urge young innovators to turn prototypes into scalable solutions",
+   "url": "https://capitalfm.africa/climate-experts-urge-young-innovators-to-turn-prototypes-into-scalable-solutions/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "at": "2026-12-17T15:56:46+00:00",
+   "source": "Capital FM",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "IG Kanja, DCI ordered to produce missing Mathe wa Ngara in court",
+   "url": "https://www.standardmedia.co.ke/article/2001564483/ig-kanja-dci-ordered-to-produce-missing-mathe-wa-ngara-in-court",
+   "at": "2026-12-17T15:54:43+00:00",
+   "source": "The Standard",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
+   "at": "2026-12-17T15:43:36+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "South Africa's Nortje derails England's solid start",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-17T15:43:03+00:00",
+   "source": "BBC Africa",
+   "tier": 2,
+   "geo": "africa",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
+   "at": "2026-12-17T15:30:49+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Tergat and Gebrsellasie to grace inaugural Sisibo Marathon on Saturday",
+   "url": "https://www.kbc.co.ke/tergat-and-gebrsellasie-to-grace-inaugural-sisibo-marathon-on-saturday/",
+   "at": "2026-12-17T15:14:08+00:00",
+   "source": "KBC",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Lutnick Says Alice Huang Will Be Indicted ‘Very Soon’ Over Nvidia Chip Diversion Probe",
+   "url": "https://capitalfm.africa/lutnick-says-alice-huang-will-be-indicted-very-soon-over-nvidia-chip-diversion-probe/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "at": "2026-12-17T15:11:47+00:00",
+   "source": "Capital FM",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Envoy urges Chinese firms to contribute more to Kenya’s development",
+   "url": "https://www.kbc.co.ke/envoy-urges-chinese-firms-to-contribute-more-to-kenyas-development/",
+   "at": "2026-12-17T15:11:35+00:00",
+   "source": "KBC",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "KNH Scales Down Some Inpatient Services as Renovation Works Enter Phase II",
+   "url": "https://capitalfm.africa/knh-scales-down-some-inpatient-services-as-renovation-works-enter-phase-ii/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "at": "2026-12-17T15:05:31+00:00",
+   "source": "Capital FM",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
+   "at": "2026-12-17T14:57:21+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "US Air Force officer first to be discharged for opposing Iran war",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
+   "at": "2026-12-17T14:47:50+00:00",
+   "source": "Al Jazeera",
+   "tier": 2,
+   "geo": "world",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+   "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+   "at": "2026-12-17T14:42:20+00:00",
+   "source": "BBC Africa",
+   "tier": 2,
+   "geo": "africa",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+   "url": "https://capitalfm.africa/sara-duterte-ousted-as-philippines-vice-president-and-banned-from-politics/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "at": "2026-12-17T14:39:05+00:00",
+   "source": "Capital FM",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "47% of counties risk losing assets worth millions on poor records",
+   "url": "https://www.kbc.co.ke/47-of-counties-risk-losing-assets-worth-millions-on-poor-records/",
+   "at": "2026-12-17T14:34:50+00:00",
+   "source": "KBC",
+   "tier": 2,
+   "geo": "kenya",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
+  {
+   "title": "Women Rep condemns defilement of a 13-year-old",
+   "url": "https://www.kenyanews.go.ke/women-rep-condemns-defilement-of-a-13-year-old/",
+   "at": "2026-12-17T14:31:11+00:00",
+   "source": "Kenya News Agency",
+   "tier": 1,
+   "geo": "kenya",
+   "seen": "2026-12-17T19:13:26+00:00"
+  },
   {
    "title": "120 Youths turn up for KDF recruitment in Vihiga",
    "url": "https://www.kenyanews.go.ke/120-youths-turn-up-for-kdf-recruitment-in-vihiga/",
@@ -8,7 +332,7 @@
    "source": "Kenya News Agency",
    "tier": 1,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Betika Meru football challenge to conclude this Sunday",
@@ -17,16 +341,7 @@
    "source": "KBC",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Kiambu residents sensitised on affordable housing opportunities",
-   "url": "https://www.kenyanews.go.ke/kiambu-residents-sensitised-on-affordable-housing-opportunities/",
-   "at": "2026-12-17T14:06:01+00:00",
-   "source": "Kenya News Agency",
-   "tier": 1,
-   "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "CS Wandayi Calls for Tighter Security After Vandalism of 13 Electricity Towers",
@@ -35,16 +350,7 @@
    "source": "Capital FM",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "LIVE: Congress to vote as Trump vows repeated vetoes against Epstein bills",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
-   "at": "2026-12-17T14:00:16+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Orengo Delays Siaya State of County Address Amid MCA Allowance Dispute",
@@ -53,7 +359,7 @@
    "source": "Capital FM",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Govt shifts focus to economic empowerment after restoring security in Kerio Valley",
@@ -62,7 +368,7 @@
    "source": "KBC",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
@@ -71,52 +377,7 @@
    "source": "Capital FM",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "TVET institutions urged to expand income generation beyond Sh863 million",
-   "url": "https://www.kenyanews.go.ke/tvet-institutions-urged-to-expand-income-generation-beyond-sh863-million/",
-   "at": "2026-12-17T13:20:57+00:00",
-   "source": "Kenya News Agency",
-   "tier": 1,
-   "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
-   "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
-   "at": "2026-12-17T13:20:28+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Kabogo pushes for faster implementation of digital economy project",
-   "url": "https://www.kenyanews.go.ke/kabogo-pushes-for-faster-implementation-of-digital-economy-project/",
-   "at": "2026-12-17T13:14:00+00:00",
-   "source": "Kenya News Agency",
-   "tier": 1,
-   "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Indigenous leader Chief Raoni laid to rest in the Amazon forest",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
-   "at": "2026-12-17T13:07:40+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "A Model Predator",
-   "url": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
-   "at": "2026-12-17T13:00:00+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Cheruiyot’s case against blogger Nyakundi collapses over failure to serve summons",
@@ -125,160 +386,7 @@
    "source": "Capital FM",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
-   "url": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss",
-   "at": "2026-12-17T12:52:44+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-   "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-   "at": "2026-12-17T12:30:24+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Court releases Regina Re's daughter on Sh100,000 bail over grandmother's murder",
-   "url": "https://www.standardmedia.co.ke/article/2001564461/court-releases-regina-re-s-daughter-on-sh100-000-bail-over-grandmother-s-murder",
-   "at": "2026-12-17T12:29:00+00:00",
-   "source": "The Standard",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "‘Streets on fire’: Political violence grips Israel for another night",
-   "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
-   "at": "2026-12-17T12:27:16+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "EACC Warns State Officers Against Political Activities Ahead of 2027 Elections",
-   "url": "https://capitalfm.africa/eacc-warns-state-officers-against-political-activities-ahead-of-2027-elections/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "at": "2026-12-17T12:26:36+00:00",
-   "source": "Capital FM",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "ODM acting secretary general Catherine Omanyo loses mother",
-   "url": "https://capitalfm.africa/odm-acting-secretary-general-catherine-omanyo-loses-mother/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "at": "2026-12-17T12:26:26+00:00",
-   "source": "Capital FM",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
-   "url": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
-   "at": "2026-12-17T12:25:37+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
-   "url": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
-   "at": "2026-12-17T12:23:30+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
-   "url": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
-   "at": "2026-12-17T12:20:40+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "OPINION: China is a development partner Kenya cannot afford to overlook",
-   "url": "https://capitalfm.africa/china-is-a-development-partner-kenya-cannot-afford-to-overlook/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "at": "2026-12-17T11:58:44+00:00",
-   "source": "Capital FM",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
-   "url": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss",
-   "at": "2026-12-17T11:56:50+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "WHO Lauds Kenya for Strengthening Medicines and Vaccines Regulatory System",
-   "url": "https://capitalfm.africa/who-lauds-kenya-for-strengthening-medicines-and-vaccines-regulatory-system/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "at": "2026-12-17T11:48:37+00:00",
-   "source": "Capital FM",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
-   "url": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss",
-   "at": "2026-12-17T11:44:57+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Safaricom extends M-PESA Till and PayBill payments to Rwanda, Uganda and Tanzania",
-   "url": "https://capitalfm.africa/safaricom-extends-m-pesa-till-and-paybill-payments-to-rwanda-uganda-and-tanzania/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "at": "2026-12-17T11:44:16+00:00",
-   "source": "Capital FM",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
-   "url": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss",
-   "at": "2026-12-17T11:42:25+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-   "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-17T11:22:57+00:00",
-   "source": "BBC Africa",
-   "tier": 2,
-   "geo": "africa",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
-   "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
-   "at": "2026-12-17T10:58:02+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
@@ -287,25 +395,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Gachagua warns Ruto of mega protests, says June 25 was just a ‘small dose’",
-   "url": "https://capitalfm.africa/gachagua-warns-ruto-of-mega-protests-says-june-25-was-just-a-small-dose/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "at": "2026-12-17T10:51:17+00:00",
-   "source": "Capital FM",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
-   "url": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
-   "at": "2026-12-17T10:49:08+00:00",
-   "source": "Al Jazeera",
-   "tier": 2,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Kenya attains WHO Level 3 status in medicines regulation",
@@ -314,7 +404,7 @@
    "source": "KBC",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Dorita Macharia murder: Thandi Malaika released on bail under strict conditions",
@@ -323,16 +413,7 @@
    "source": "KBC",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Nigeria hit by nationwide blackout after power grid collapse",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-17T09:33:39+00:00",
-   "source": "BBC Africa",
-   "tier": 2,
-   "geo": "africa",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Ssadi, Ronoo, Mr Tee make Nairobi dating culture focus of new song",
@@ -341,52 +422,7 @@
    "source": "KBC",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Tea farmers welcome directive to release Ksh 131M in pending pay",
-   "url": "https://www.kbc.co.ke/tea-farmers-welcome-directive-to-release-ksh-131m-in-pending-pay/",
-   "at": "2026-12-17T08:58:57+00:00",
-   "source": "KBC",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Govt steps up efforts to strengthen border security",
-   "url": "https://www.kbc.co.ke/govt-steps-up-efforts-to-strengthen-border-security/",
-   "at": "2026-12-17T08:04:28+00:00",
-   "source": "KBC",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Politicians urged to halt campaigns during festive season",
-   "url": "https://www.kbc.co.ke/politicians-urged-to-halt-campaigns-during-festive-season/",
-   "at": "2026-12-17T07:53:10+00:00",
-   "source": "KBC",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "KESRETI explores smart technology to transform sugarcane",
-   "url": "https://www.kbc.co.ke/kesri-explores-smart-technology-to-transform-sugarcane/",
-   "at": "2026-12-17T07:40:39+00:00",
-   "source": "KBC",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Leaders of four BRICS countries outline global economic priorities at G20 summit",
-   "url": "https://www.kbc.co.ke/leaders-of-four-brics-countries-outline-global-economic-priorities-at-g20-summit/",
-   "at": "2026-12-17T07:08:22+00:00",
-   "source": "KBC",
-   "tier": 2,
-   "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "US plans to end deportation protections for Sudanese nationals",
@@ -395,7 +431,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Young Africans hired to play video games for Chinese players",
@@ -404,25 +440,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-16T17:57:44+00:00",
-   "source": "BBC Africa",
-   "tier": 2,
-   "geo": "africa",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-   "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-   "at": "2026-12-16T15:46:04+00:00",
-   "source": "BBC Africa",
-   "tier": 2,
-   "geo": "africa",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Murkomen promises end to double screening for domestic air travellers",
@@ -431,7 +449,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
@@ -440,7 +458,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Sakaja's 10,000 Bayern-Ajax tickets plan hits hurdle",
@@ -449,7 +467,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
@@ -458,7 +476,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
@@ -467,7 +485,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Relief for motorists as EPRA reduces fuel prices",
@@ -476,7 +494,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Ruto arrives in US for G20 summit as Kenya joins select African invitees",
@@ -485,7 +503,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Nigeria immigration system breach - could your identity be at risk?",
@@ -494,7 +512,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Uhuru pledges support for Matiang'i's presidential bid in Kisii",
@@ -503,7 +521,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
@@ -512,7 +530,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Eritreans flee to the mountains as military call-up intensifies",
@@ -521,7 +539,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Uhuru returns to Gusii to rally Jubilee support behind Matiang'i",
@@ -530,7 +548,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
@@ -539,7 +557,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Africa's $10bn startup boom in question as firms close shop",
@@ -548,7 +566,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
@@ -557,7 +575,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Gachagua visits Uhuru at Ichaweri amid calls for Mt Kenya unity",
@@ -566,7 +584,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
@@ -575,7 +593,7 @@
    "source": "BBC Africa",
    "tier": 2,
    "geo": "africa",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Federal Reserve issues FOMC statement",
@@ -584,7 +602,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
@@ -593,7 +611,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Top faces of 2026 KJSEA",
@@ -602,7 +620,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "IEBC: Why court petitions could derail 2027 polls preparations",
@@ -611,7 +629,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Six to face money laundering charges over Sh54.8 million US student aid fraud",
@@ -620,7 +638,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Clerics warn Homa Bay politicians against hiring goons to cause violence",
@@ -629,7 +647,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Gachagua questions Mudavadi's expanded Executive Office role",
@@ -638,7 +656,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -647,7 +665,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Sifuna breaks silence on Miru Systems tender",
@@ -656,7 +674,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Kindiki tells off leaders eyeing running mate post",
@@ -665,7 +683,7 @@
    "source": "The Standard",
    "tier": 2,
    "geo": "kenya",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
@@ -674,7 +692,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
@@ -683,7 +701,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
@@ -692,7 +710,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -701,7 +719,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Federal Reserve announces College Fed Challenge winners",
@@ -710,7 +728,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
@@ -719,7 +737,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
@@ -728,7 +746,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   },
   {
    "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
@@ -737,25 +755,7 @@
    "source": "US Federal Reserve",
    "tier": 1,
    "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Agencies extend comment period for proposed third-party risk management guidance",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
-   "at": "2026-11-13T21:15:00+00:00",
-   "source": "US Federal Reserve",
-   "tier": 1,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
-  },
-  {
-   "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-   "at": "2026-11-12T18:30:00+00:00",
-   "source": "US Federal Reserve",
-   "tier": 1,
-   "geo": "world",
-   "seen": "2026-12-17T14:27:36+00:00"
+   "seen": "2026-12-17T19:13:26+00:00"
   }
  ]
 }
