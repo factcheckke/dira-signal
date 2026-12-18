@@ -2,6 +2,474 @@
 "month": "2026-12",
 "items": [
 {
+"title": "Naivasha Special Economic Zone attracts 24 investors",
+"url": "https://www.kenyanews.go.ke/naivasha-special-economic-zone-attracts-24-investors-as-development-gains-momentum/",
+"at": "2026-12-18T14:29:14+00:00",
+"source": "Kenya News Agency",
+"tier": 1,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "NTSA warns unlicensed Bodaboda riders as festive season approaches",
+"url": "https://www.kbc.co.ke/ntsa-warns-unlicensed-bodaboda-riders-as-festive-season-approaches/",
+"at": "2026-12-18T14:26:49+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Garbage piles up in Beirut amid Hezbollah protests",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
+"at": "2026-12-18T14:22:23+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "IPL vs PSL: The battle for cricket’s biggest stars",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
+"at": "2026-12-18T14:18:33+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "‘Leave IEBC alone’: Ruto, Kindiki warn politicians against election interference",
+"url": "https://capitalfm.africa/leave-iebc-alone-ruto-kindiki-warn-politicians-against-election-interference/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-18T14:15:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Taita Taveta, SNV sign five-year deal to boost clean energy, youth employment",
+"url": "https://www.kenyanews.go.ke/taita-taveta-snv-sign-five-year-deal-to-boost-clean-energy-youth-employment/",
+"at": "2026-12-18T14:10:55+00:00",
+"source": "Kenya News Agency",
+"tier": 1,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+"at": "2026-12-18T13:54:52+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+"url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+"at": "2026-12-18T13:45:57+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Murang’a launches Alternative Justice System to ease court congestion",
+"url": "https://www.kenyanews.go.ke/muranga-launches-alternative-justice-system-to-ease-court-congestion/",
+"at": "2026-12-18T13:40:02+00:00",
+"source": "Kenya News Agency",
+"tier": 1,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+"url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+"at": "2026-12-18T13:38:16+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "UDA defends IEBC, rejects claims of voter suppression",
+"url": "https://www.kenyanews.go.ke/uda-defends-iebc-rejects-claims-of-voter-suppression/",
+"at": "2026-12-18T13:33:51+00:00",
+"source": "Kenya News Agency",
+"tier": 1,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "IGAD Deputy Chief Ware Leads Somali Leaders in Apologising to Kenya Over Al-Shabaab Claims",
+"url": "https://capitalfm.africa/igad-deputy-chief-ware-leads-somali-leaders-in-apologising-to-kenya-over-al-shabaab-claims/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-18T13:29:33+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Israeli forces fire stun grenades at Al Jazeera crew",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
+"at": "2026-12-18T13:27:16+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Ruto commissions 63MW Olkaria 1 geothermal power plant",
+"url": "https://www.kbc.co.ke/ruto-commissions-63mw-olkaria-1-geothermal-power-plant/",
+"at": "2026-12-18T13:19:19+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "EACC warns traffic officers against turning Christmas roadblocks into bribe points",
+"url": "https://capitalfm.africa/eacc-warns-traffic-officers-against-turning-christmas-roadblocks-into-bribe-points/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-18T13:15:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Kenya Forest Service Officer Allegedly Kills Two Girls, Injures One in Mount Elgon Before Suicide",
+"url": "https://capitalfm.africa/kenya-forest-service-officer-allegedly-kills-two-girls-injures-one-in-mount-elgon-before-suicide/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-18T12:54:38+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Sakaja Expands Dishi na County to Public Day Secondary Schools From January 2027",
+"url": "https://capitalfm.africa/sakaja-expands-dishi-na-county-to-public-day-secondary-schools-from-january-2027/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-18T12:50:42+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "City of Champions ready for Sisibo Marathon",
+"url": "https://www.kbc.co.ke/city-of-champions-ready-for-sisibo-marathon/",
+"at": "2026-12-18T12:48:48+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Arrests after nearly six million Kenyan coins stolen in UK",
+"url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
+"at": "2026-12-18T12:46:04+00:00",
+"source": "BBC Africa",
+"tier": 2,
+"geo": "africa",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Lands Department Emerges Top Public Service Performer as Korir Applauds Staff",
+"url": "https://capitalfm.africa/lands-department-emerges-top-public-service-performer-as-korir-applauds-staff/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-18T12:45:44+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "DPP Seeks Additional 55 Years in Jail for Shakahola Cult Leader Paul Mackenzie",
+"url": "https://capitalfm.africa/dpp-seeks-additional-55-years-in-jail-for-shakahola-cult-leader-paul-mackenzie/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-18T12:42:15+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Supreme Court upholds Deputy CJ’s powers in Gachagua impeachment case",
+"url": "https://capitalfm.africa/supreme-court-upholds-deputy-cjs-powers-in-gachagua-impeachment-case/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-18T12:36:04+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Eight people die as floods hit Tanzania's main city",
+"url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+"at": "2026-12-18T12:34:50+00:00",
+"source": "BBC Africa",
+"tier": 2,
+"geo": "africa",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Pochettino seeks ‘whole package’ in January to save Man Utd from relegation",
+"url": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
+"at": "2026-12-18T12:31:23+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+"url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
+"at": "2026-12-18T12:30:46+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+"url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+"at": "2026-12-18T12:17:57+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
+"url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
+"at": "2026-12-18T12:07:17+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
+"url": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
+"at": "2026-12-18T12:06:21+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Guterres admits UN failed to protect people in Gaza, Ukraine",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
+"at": "2026-12-18T12:01:00+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Five arrested as NEMA intensifies plastic bag crackdown",
+"url": "https://www.kbc.co.ke/five-arrested-as-nema-intensifies-plastic-bag-crackdown/",
+"at": "2026-12-18T11:56:29+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "‘Cheers are not enough’: Uhuru challenges Sifuna’s supporters",
+"url": "https://capitalfm.africa/cheers-are-not-enough-uhuru-challenges-sifunas-supporters/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-18T11:56:26+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "PS Omollo says Ruto’s development record will secure him second term",
+"url": "https://www.kbc.co.ke/ps-omollo-says-rutos-development-record-will-secure-him-second-term/",
+"at": "2026-12-18T11:53:20+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Court rejects bid to scrap IEBC's 2027 manual voting, orders technology reforms",
+"url": "https://www.standardmedia.co.ke/article/2001564535/court-rejects-bid-to-scrap-iebc-s-2027-manual-voting-orders-technology-reforms",
+"at": "2026-12-18T11:41:00+00:00",
+"source": "The Standard",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Kenya to launch Taifa One platform to integrate government systems under one login",
+"url": "https://capitalfm.africa/kenya-to-launch-taifa-one-platform-to-integrate-government-systems-under-one-login/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-18T11:35:11+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
+"url": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
+"at": "2026-12-18T11:35:05+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "‘No armed factions’ says Iraqi PM from former Kataib Hezbollah stronghold",
+"url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
+"at": "2026-12-18T11:31:50+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Africa’s private sector urged to avail affordable credit for industrialisation",
+"url": "https://www.kbc.co.ke/africas-private-sector-urged-to-avail-affordable-credit-for-industrialisation/",
+"at": "2026-12-18T11:20:53+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Photos: Qatar marks National Day with patriotic pride and public events",
+"url": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss",
+"at": "2026-12-18T11:19:03+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "1-month-old baby dies from extreme cold in Gaza",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
+"at": "2026-12-18T11:14:11+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Historic for Morocco as ACES is recognised by IESF as sole confederation of African esport",
+"url": "https://www.kbc.co.ke/historic-for-morocco-as-aces-is-recognised-by-iesf-as-sole-confederation-of-african-esport/",
+"at": "2026-12-18T11:10:19+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss",
+"at": "2026-12-18T10:56:28+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+"url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+"at": "2026-12-18T10:35:35+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Ukraine strikes key bridge that connects Russia with Crimea",
+"url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+"at": "2026-12-18T10:34:43+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "‘I want my brother back’: Families of missing Indian coal miners despair",
+"url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
+"at": "2026-12-18T10:32:27+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
+"url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss",
+"at": "2026-12-18T10:10:17+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "India mine blast exposes safety lapses as death toll climbs",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
+"at": "2026-12-18T09:45:03+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Chinese investors explore industrial investment opportunities in Kenya",
+"url": "https://www.kbc.co.ke/chinese-investors-explore-industrial-investment-opportunities-in-kenya/",
+"at": "2026-12-18T09:42:43+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Dancehall artist Ce’cile enjoys a taste of Nairobi ahead of weekend concert",
+"url": "https://www.kbc.co.ke/dancehall-artist-cecile-enjoys-a-taste-of-nairobi-ahead-of-weekend-concert/",
+"at": "2026-12-18T09:38:20+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "In the country that renamed Christmas, what place is left for the Church?",
+"url": "https://www.aljazeera.com/features/longform/2026/12/18/in-the-country-that-renamed-christmas-what-place-is-left-for-the-church?traffic_source=rss",
+"at": "2026-12-18T09:34:04+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Brian Kiplagat extradited to UK to face trial in Marianne Kilonzi murder",
+"url": "https://www.kbc.co.ke/brian-kiplagat-extradited-to-uk-to-face-trial-in-marianne-kilonzi-murder/",
+"at": "2026-12-18T09:16:35+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
+"url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+"at": "2026-12-18T09:12:12+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
+"title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
+"at": "2026-12-18T08:59:27+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-18T14:42:33+00:00"
+},
+{
 "title": "Trump says he has ‘nothing to hide’ after Congress overrides Epstein files veto",
 "url": "https://capitalfm.africa/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
 "at": "2026-12-18T07:50:29+00:00",
