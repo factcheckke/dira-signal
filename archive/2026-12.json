@@ -2,6 +2,267 @@
 "month": "2026-12",
 "items": [
 {
+"title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+"url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+"at": "2026-12-22T18:05:19+00:00",
+"source": "BBC Africa",
+"tier": 2,
+"geo": "africa",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
+"url": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
+"at": "2026-12-22T17:50:37+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
+"url": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
+"at": "2026-12-22T17:30:41+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Israeli attacks kill five Palestinians across Gaza",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+"at": "2026-12-22T17:15:14+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Political analyst Mark Bichachi dies after prolonged illness",
+"url": "https://www.standardmedia.co.ke/article/2001564743/political-analyst-mark-bichachi-dies-after-prolonged-illness",
+"at": "2026-12-22T17:12:10+00:00",
+"source": "The Standard",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Maradona doctors given prison terms of up to 10 years over his death",
+"url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
+"at": "2026-12-22T16:40:36+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+"url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+"at": "2026-12-22T16:35:18+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Diego Maradona: The people’s anti-colonial footballer",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
+"at": "2026-12-22T16:03:58+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "India’s coal mine disaster: Families clash with government over delays",
+"url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
+"at": "2026-12-22T15:55:13+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Fifth baby dies from cold as Israel restricts aid to Gaza",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
+"at": "2026-12-22T15:50:33+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
+"at": "2026-12-22T15:22:51+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+"url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+"at": "2026-12-22T15:06:08+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Grieving families receive bodies of miners killed in India blast",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+"at": "2026-12-22T14:58:17+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
+"url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
+"at": "2026-12-22T14:54:23+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Chilean police use water cannons against river pollution protesters",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
+"at": "2026-12-22T14:46:32+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
+"url": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
+"at": "2026-12-22T14:37:56+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "IEBC certifies Linda Mwananchi Movement’s nomination rules ahead of 2027 elections",
+"url": "https://capitalfm.africa/iebc-certifies-linda-mwananchi-movements-nomination-rules-ahead-of-2027-elections/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-22T14:12:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+"url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+"at": "2026-12-22T13:45:41+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Israeli students shave heads in solidarity with detained Palestinian",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
+"at": "2026-12-22T13:36:17+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Israeli drone strike kills three in central Gaza",
+"url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+"at": "2026-12-22T13:36:01+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
+"url": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
+"at": "2026-12-22T13:31:45+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "China warns the US over threats to Cuba. What can it do?",
+"url": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do?traffic_source=rss",
+"at": "2026-12-22T13:05:01+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+"url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+"at": "2026-12-22T13:00:55+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+"url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
+"at": "2026-12-22T12:58:29+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Al-Hilal’s Watkins dismisses Premier League return amid Man United link",
+"url": "https://www.aljazeera.com/sports/2026/12/22/al-hilals-watkins-dismisses-premier-league-return-amid-man-united-link?traffic_source=rss",
+"at": "2026-12-22T12:46:51+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
+"at": "2026-12-22T12:15:54+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+"url": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss",
+"at": "2026-12-22T12:15:24+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
+"url": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
+"at": "2026-12-22T12:13:59+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
+"title": "Kenya Railways increases Nanyuki Safari Train trips to meet festive demand",
+"url": "https://capitalfm.africa/kenya-railways-increases-nanyuki-safari-train-trips-to-meet-festive-demand/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-22T12:00:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T18:19:29+00:00"
+},
+{
 "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
 "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
 "at": "2026-12-22T11:40:09+00:00",
@@ -252,6 +513,15 @@
 "tier": 2,
 "geo": "kenya",
 "seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Is your business protected against festive season cybercrime?",
+"url": "https://capitalfm.africa/is-your-business-protected-against-festive-season-cybercrime/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-22T06:44:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T18:19:29+00:00"
 },
 {
 "title": "Ruto Signs Anti-Doping Bill Into Law, Targets Drug Dealers in Sports",
