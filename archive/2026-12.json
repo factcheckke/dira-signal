@@ -2,6 +2,168 @@
 "month": "2026-12",
 "items": [
 {
+"title": "Security Council picks Catherine Pollard as interim UN chief",
+"url": "https://www.kbc.co.ke/security-council-picks-catherine-pollard-as-interim-un-chief/",
+"at": "2026-12-22T03:57:17+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "New York mass shooter convicted of hate crimes, may face death penalty",
+"url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
+"at": "2026-12-22T03:40:06+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "From clubs to teargas and gunfire: How thousands defied political terror to attend Sifuna's rally",
+"url": "https://www.standardmedia.co.ke/article/2001564685/from-clubs-to-teargas-and-gunfire-how-thousands-defied-political-terror-to-attend-sifuna-s-rally",
+"at": "2026-12-22T03:30:00+00:00",
+"source": "The Standard",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+"url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+"at": "2026-12-22T03:24:09+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "UN Security Council recommends Catherine Pollard as interim chief",
+"url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+"at": "2026-12-22T03:03:14+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "SpaceX catches Starship booster, part one of double catch",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+"at": "2026-12-22T02:33:04+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "Eisenkot leaves for first meeting with President Trump",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+"at": "2026-12-22T02:26:20+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+"url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+"at": "2026-12-22T02:17:27+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+"url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
+"at": "2026-12-22T02:00:14+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "Six-storey building collapses in Konya, Turkiye",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
+"at": "2026-12-22T01:31:01+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "Poland detains four suspected of Russia-linked arson plots",
+"url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+"at": "2026-12-22T01:12:23+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+"url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
+"at": "2026-12-22T00:34:03+00:00",
+"source": "BBC Africa",
+"tier": 2,
+"geo": "africa",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "Sirens sound as Kuwait comes under Iranian attack",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+"at": "2026-12-22T00:20:07+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+"url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+"at": "2026-12-22T00:00:00+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "North Korea adopts new measures to strengthen nuclear arsenal",
+"url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+"at": "2026-12-21T23:43:42+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+"url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+"at": "2026-12-21T23:42:12+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "Iraq condemns drone strike amid suspicion of assassination",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+"at": "2026-12-21T23:38:01+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
+"title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
+"url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
+"at": "2026-12-21T23:35:31+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T04:14:11+00:00"
+},
+{
 "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
 "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
 "at": "2026-12-21T22:07:32+00:00",
