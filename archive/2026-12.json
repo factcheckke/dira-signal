@@ -2,6 +2,357 @@
 "month": "2026-12",
 "items": [
 {
+"title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+"url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+"at": "2026-12-22T11:40:09+00:00",
+"source": "BBC Africa",
+"tier": 2,
+"geo": "africa",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Regional Commissioner warns bar owners against selling illicit alcohol during festivities",
+"url": "https://www.kenyanews.go.ke/regional-commissioner-warns-bar-owners-against-selling-illicit-alcohol-during-festivities/",
+"at": "2026-12-22T11:13:48+00:00",
+"source": "Kenya News Agency",
+"tier": 1,
+"geo": "kenya",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Busia residents in fear over disruption of HIV treatment",
+"url": "https://www.kenyanews.go.ke/busia-residents-in-fear-over-disruption-of-hiv-treatment/",
+"at": "2026-12-22T11:10:36+00:00",
+"source": "Kenya News Agency",
+"tier": 1,
+"geo": "kenya",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "KeNHA warns motorists of heavy traffic on major highways as Kenyans travel for Christmas",
+"url": "https://capitalfm.africa/kenha-warns-motorists-of-heavy-traffic-on-major-highways-as-kenyans-travel-for-christmas/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-22T11:00:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+"url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+"at": "2026-12-22T10:54:11+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "New IEBC CEO sworn in, pledges commitment to credible 2027 elections",
+"url": "https://www.kenyanews.go.ke/new-iebc-ceo-sworn-in-pledges-commitment-to-credible-2027-elections/",
+"at": "2026-12-22T10:50:54+00:00",
+"source": "Kenya News Agency",
+"tier": 1,
+"geo": "kenya",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Three Charged Over Theft of Ayrshire Cattle Worth Sh220,000 in Uasin Gishu",
+"url": "https://www.kenyanews.go.ke/three-charged-over-theft-of-ayrshire-cattle-worth-sh220000-in-uasin-gishu/",
+"at": "2026-12-22T10:36:36+00:00",
+"source": "Kenya News Agency",
+"tier": 1,
+"geo": "kenya",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+"url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
+"at": "2026-12-22T10:24:45+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Gachagua reshuffles DCP leadership, appoints Kang’ata and confirms Methu",
+"url": "https://capitalfm.africa/gachagua-reshuffles-dcp-leadership-appoints-kangata-and-confirms-methu/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-22T10:21:01+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+"url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+"at": "2026-12-22T10:18:30+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Appeals Court to rule within two days on Ruto's bid to revive Sh208bn US health deal",
+"url": "https://www.standardmedia.co.ke/article/2001564723/appeals-court-to-rule-within-two-days-on-ruto-s-bid-to-revive-sh208bn-us-health-deal",
+"at": "2026-12-22T10:04:50+00:00",
+"source": "The Standard",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Police can legally drive your car during traffic crackdown, NPS warns motorists",
+"url": "https://capitalfm.africa/police-can-legally-drive-your-car-during-traffic-crackdown-nps-warns-motorists/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-22T09:58:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
+"url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
+"at": "2026-12-22T09:56:59+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+"url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
+"at": "2026-12-22T09:51:07+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
+"url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
+"at": "2026-12-22T09:26:52+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
+"url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
+"at": "2026-12-22T09:25:20+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+"url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+"at": "2026-12-22T09:07:35+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "IEBC CEO Omerikwa sworn in as 2027 election preparations gather pace",
+"url": "https://capitalfm.africa/iebc-ceo-omerikwa-sworn-in-as-2027-election-preparations-gather-pace/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-22T09:04:51+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "The German government risks losing the public on foreign policy",
+"url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
+"at": "2026-12-22T08:18:29+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+"url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+"at": "2026-12-22T08:14:20+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "MERS cases confirmed in China: Here’s what you need to know",
+"url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+"at": "2026-12-22T07:55:59+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Famine to hit several areas of South Sudan imminently, experts warn",
+"url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+"at": "2026-12-22T07:43:20+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Inside the fight to stop Ebola spreading in DR Congo",
+"url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+"at": "2026-12-22T07:35:32+00:00",
+"source": "BBC Africa",
+"tier": 2,
+"geo": "africa",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "DCI Appeals for Help Tracing Two Missing Sisters in Nakuru",
+"url": "https://capitalfm.africa/dci-appeals-for-help-tracing-two-missing-sisters-in-nakuru/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-22T07:09:46+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "As the AfD enters power, some in eastern Germany organise to resist",
+"url": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
+"at": "2026-12-22T07:05:48+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Ruto Enacts New Law Requiring Publishers to Submit Digital Copies of Books",
+"url": "https://capitalfm.africa/ruto-enacts-new-law-requiring-publishers-to-submit-digital-copies-of-books/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-22T07:04:08+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Are Israel’s far-right media outlets and Nation State Law under attack?",
+"url": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
+"at": "2026-12-22T07:02:18+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Ida Odinga calls for peace as ODM-MDG rivalry threatens to weaken the party",
+"url": "https://capitalfm.africa/ida-odinga-calls-for-peace-as-odm-mdg-rivalry-threatens-to-weaken-the-party/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-22T06:45:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Ruto Signs Anti-Doping Bill Into Law, Targets Drug Dealers in Sports",
+"url": "https://capitalfm.africa/ruto-signs-anti-doping-bill-into-law-targets-drug-dealers-in-sports/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-22T06:34:12+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "High Court awards advocate Sh500,000 over police teargas attack during 2024 protests",
+"url": "https://capitalfm.africa/high-court-awards-advocate-sh500000-over-police-teargas-attack-during-2024-protests/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-22T06:29:33+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Ruto Accuses Former Powerful Families of Plotting to Control 2027 Election",
+"url": "https://capitalfm.africa/ruto-accuses-former-powerful-families-of-plotting-to-control-2027-election/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-22T06:25:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Why cleaning human waste in Pakistan is a question of caste",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
+"at": "2026-12-22T06:01:05+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
+"url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+"at": "2026-12-22T05:30:27+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "UN appoints caretaker chief as search for Guterres successor stalls",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+"at": "2026-12-22T05:11:45+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "NASA chief urges Space Force protection amid ‘threatening assets’",
+"url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
+"at": "2026-12-22T05:06:16+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Death toll rises to 19 as search for Ecuador flood victims continues",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+"at": "2026-12-22T05:05:02+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+"url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+"at": "2026-12-22T05:00:41+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+"url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+"at": "2026-12-22T04:15:33+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
+"title": "Palestinian man saves puppy after Israeli demolition",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+"at": "2026-12-22T03:58:42+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-22T11:45:16+00:00"
+},
+{
 "title": "Security Council picks Catherine Pollard as interim UN chief",
 "url": "https://www.kbc.co.ke/security-council-picks-catherine-pollard-as-interim-un-chief/",
 "at": "2026-12-22T03:57:17+00:00",
@@ -531,6 +882,15 @@
 "tier": 2,
 "geo": "world",
 "seen": "2026-12-21T17:13:13+00:00"
+},
+{
+"title": "Buzz off! Swarm of bees stops game in Benin",
+"url": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo?at_medium=RSS&at_campaign=rss",
+"at": "2026-12-21T13:11:29+00:00",
+"source": "BBC Africa",
+"tier": 2,
+"geo": "africa",
+"seen": "2026-12-22T11:45:16+00:00"
 },
 {
 "title": "'It wasn't me': Ruto denies ordering police to shoot Gen Z protesters",
