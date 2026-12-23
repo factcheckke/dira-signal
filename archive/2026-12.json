@@ -2,6 +2,366 @@
 "month": "2026-12",
 "items": [
 {
+"title": "Six arrested over gruesome murder of Narok businessman",
+"url": "https://www.kbc.co.ke/six-arrested-over-gruesome-murder-of-narok-businessman/",
+"at": "2026-12-23T17:41:41+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Is NATO still fit for purpose? Military chief on a changing threat",
+"url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+"at": "2026-12-23T17:00:00+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "People in Lebanon adapt to protests and road closures",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+"at": "2026-12-23T16:38:11+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+"url": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+"at": "2026-12-23T16:34:23+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Nigeria blacklists suspected financiers of terror groups and freezes their accounts",
+"url": "https://www.bbc.co.uk/news/articles/cw1mm9vyv0yzo?at_medium=RSS&at_campaign=rss",
+"at": "2026-12-23T16:21:39+00:00",
+"source": "BBC Africa",
+"tier": 2,
+"geo": "africa",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+"url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
+"at": "2026-12-23T16:12:58+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+"url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
+"at": "2026-12-23T15:52:23+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Iran’s strategy for a wider war and building economic resilience",
+"url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+"at": "2026-12-23T15:43:05+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Chelsea’s Cole Palmer has home burgled during Premier League game",
+"url": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
+"at": "2026-12-23T15:35:54+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
+"url": "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss",
+"at": "2026-12-23T15:05:33+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
+"at": "2026-12-23T15:03:08+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Argentine president mocks opposition members of parliament",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament?traffic_source=rss",
+"at": "2026-12-23T14:39:57+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Man United’s Lammens says Forest game is ‘most important of our lives’",
+"url": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives?traffic_source=rss",
+"at": "2026-12-23T14:27:33+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
+"at": "2026-12-23T14:16:50+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Man City’s Maresca defends under-fire Donnarumma as Newcastle trip looms",
+"url": "https://www.aljazeera.com/sports/2026/12/23/man-citys-maresca-defends-under-fire-keeper-donnarumma-mistakes-happen?traffic_source=rss",
+"at": "2026-12-23T14:03:45+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
+"url": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss",
+"at": "2026-12-23T14:03:25+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "DP Kindiki brands Opposition politicians planning demos economic saboteurs",
+"url": "https://capitalfm.africa/dp-kindiki-brands-opposition-politicians-planning-demos-economic-saboteurs/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-23T14:00:05+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
+"url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
+"at": "2026-12-23T13:53:39+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "French students from Jewish schools ‘volunteered at Israeli bases’",
+"url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
+"at": "2026-12-23T13:47:47+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+"at": "2026-12-23T13:27:48+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Kenya’s all-female biker group raise road safety awareness",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness?traffic_source=rss",
+"at": "2026-12-23T13:21:50+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Jake Paul and his titanium jaw ready for boxing return",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jake-paul-and-his-titanium-jaw-ready-for-boxing-return?traffic_source=rss",
+"at": "2026-12-23T13:19:08+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Cooper Flagg leads Mavericks past Warriors as Stephen Curry misses out",
+"url": "https://www.aljazeera.com/sports/2026/12/23/cooper-flagg-leads-mavericks-past-warriors-as-stephen-curry-misses-out?traffic_source=rss",
+"at": "2026-12-23T13:10:46+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Japan’s Akira Santillan given record seven-year tennis doping ban",
+"url": "https://www.aljazeera.com/sports/2026/12/23/japans-akira-santillan-given-record-seven-year-tennis-doping-ban?traffic_source=rss",
+"at": "2026-12-23T13:10:37+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Of cousins and retired generals: Why Gachagua is not resting easy",
+"url": "https://www.standardmedia.co.ke/article/2001564785/of-cousins-and-retired-generals-why-gachagua-is-not-resting-easy",
+"at": "2026-12-23T13:00:00+00:00",
+"source": "The Standard",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Muturi asks ICC to establish field office in Kenya ahead of planned January protests",
+"url": "https://capitalfm.africa/muturi-asks-icc-to-establish-field-office-in-kenya-ahead-of-planned-january-protests/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-23T12:58:15+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+"url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
+"at": "2026-12-23T12:58:12+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "NIS Boss Noordin Haji breaks from intelligence world to play football with Garissa youth",
+"url": "https://capitalfm.africa/nis-boss-noordin-haji-breaks-from-intelligence-world-to-play-football-with-garissa-youth/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-23T12:58:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+"url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
+"at": "2026-12-23T12:55:20+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Israeli forces intensify occupied West Bank raids, arrest dozens",
+"url": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
+"at": "2026-12-23T12:42:18+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "US gives 4,400 Somali refugees February deadline to leave or face deportation",
+"url": "https://capitalfm.africa/us-gives-4400-somali-refugees-february-deadline-to-leave-or-face-deportation/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-23T12:25:36+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Israel eyes irrigation partnerships with Kenya to help farmers cope with climate change",
+"url": "https://capitalfm.africa/israel-eyes-irrigation-partnerships-with-kenya-to-help-farmers-cope-with-climate-change/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-23T12:10:20+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Jakakimba unveils luxury speedboat named after Raila Odinga on Lake Victoria",
+"url": "https://capitalfm.africa/jakakimba-unveils-luxury-speedboat-named-after-raila-odinga-on-lake-victoria/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-23T11:55:54+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Why sale of US Red Cross building to Trump foundation prompted backlash",
+"url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
+"at": "2026-12-23T11:45:11+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Kenya banks on diplomacy to attract billions in foreign investment",
+"url": "https://capitalfm.africa/kenya-banks-on-diplomacy-to-attract-billions-in-foreign-investment/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-23T11:43:12+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Beyond the transcript: Can Africa’s universities prove what graduates can do?",
+"url": "https://www.kbc.co.ke/beyond-the-transcript-can-africas-universities-prove-what-graduates-can-do/",
+"at": "2026-12-23T11:37:34+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Kenya’s rising global profile and the question of African solidarity",
+"url": "https://www.kbc.co.ke/kenyas-rising-global-profile-and-the-question-of-african-solidarity/",
+"at": "2026-12-23T11:26:18+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Government rolls out security plan for Bayern Munich-Ajax match",
+"url": "https://capitalfm.africa/government-rolls-out-security-plan-for-bayern-munich-ajax-match/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-23T11:24:06+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "Linda Mwananchi appoints Barbara Malowa to chair National Elections Board",
+"url": "https://capitalfm.africa/linda-mwananchi-appoints-barbara-malowa-to-chair-national-elections-board/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-23T11:22:14+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
+"title": "KPS steps up performance monitoring across regional commands",
+"url": "https://capitalfm.africa/kps-steps-up-performance-monitoring-across-regional-commands/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-23T11:20:55+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
 "title": "Police suspend Kubamba Crew crusades at Nairobi’s National Archives over security concerns",
 "url": "https://capitalfm.africa/police-suspend-kubamba-crew-crusades-at-nairobis-national-archives-over-security-concerns/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
 "at": "2026-12-23T10:32:19+00:00",
@@ -90,6 +450,15 @@
 "tier": 2,
 "geo": "kenya",
 "seen": "2026-12-23T10:51:50+00:00"
+},
+{
+"title": "42 days of vigilance: The road to Ebola free Kenya",
+"url": "https://www.kbc.co.ke/42-days-of-vigilance-road-to-ebola-free-kenya/",
+"at": "2026-12-23T09:41:51+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
 },
 {
 "title": "Kenya declared Ebola-free after 42 days without new infections",
@@ -191,6 +560,15 @@
 "seen": "2026-12-23T10:51:50+00:00"
 },
 {
+"title": "Kenya declared Ebola free",
+"url": "https://www.kbc.co.ke/developing-kenya-declared-ebola-free/",
+"at": "2026-12-23T07:48:21+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
 "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
 "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
 "at": "2026-12-23T07:23:19+00:00",
@@ -236,6 +614,15 @@
 "seen": "2026-12-23T10:51:50+00:00"
 },
 {
+"title": "Over 950,000 youth undergo training on accessing AGPO opportunities",
+"url": "https://www.kbc.co.ke/over-950000-youth-undergo-training-on-accessing-agpo-opportunities/",
+"at": "2026-12-23T06:52:20+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
 "title": "US military kills two people in strike on alleged drug boat in Caribbean",
 "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
 "at": "2026-12-23T06:49:52+00:00",
@@ -243,6 +630,15 @@
 "tier": 2,
 "geo": "world",
 "seen": "2026-12-23T10:51:50+00:00"
+},
+{
+"title": "Hollywood giant Clint Eastwood dead at 96",
+"url": "https://www.kbc.co.ke/eastwood-died-at-his-ranch-in-california/",
+"at": "2026-12-23T06:45:46+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
 },
 {
 "title": "Mexican fisherman says SpaceX is hurting his catch",
@@ -254,6 +650,15 @@
 "seen": "2026-12-23T10:51:50+00:00"
 },
 {
+"title": "KDF denies killing over 100 cattle along West Pokot-Turkana border",
+"url": "https://www.kbc.co.ke/kdf-terms-the-claims-unfounded/",
+"at": "2026-12-23T06:36:30+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
+},
+{
 "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
 "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
 "at": "2026-12-23T06:18:09+00:00",
@@ -261,6 +666,15 @@
 "tier": 2,
 "geo": "world",
 "seen": "2026-12-23T10:51:50+00:00"
+},
+{
+"title": "Major milestone as Kenya set to declare Ebola-free status",
+"url": "https://www.kbc.co.ke/no-case-has-been-confirmed-for-42-days/",
+"at": "2026-12-23T06:15:30+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
 },
 {
 "title": "Why ancient Greece and Rome still matter to the European far right",
@@ -297,6 +711,15 @@
 "tier": 2,
 "geo": "world",
 "seen": "2026-12-23T10:51:50+00:00"
+},
+{
+"title": "Public officers eyeing elective seats have until Jan 10 to declare intent",
+"url": "https://www.kbc.co.ke/comprehensive-handover-notes-shall-be-prepared/",
+"at": "2026-12-23T05:22:37+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-23T17:44:19+00:00"
 },
 {
 "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
