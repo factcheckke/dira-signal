@@ -2,6 +2,141 @@
 "month": "2026-12",
 "items": [
 {
+"title": "From soaring prices to stretched budgets and empty pockets: Kenyans' hard-knock life",
+"url": "https://www.standardmedia.co.ke/article/2001565040/from-soaring-prices-to-stretched-budgets-and-empty-pockets-kenyans-hard-knock-life",
+"at": "2026-12-29T04:00:00+00:00",
+"source": "The Standard",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-29T04:19:56+00:00"
+},
+{
+"title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+"url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+"at": "2026-12-29T03:57:13+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-29T04:19:56+00:00"
+},
+{
+"title": "At least two dead, several missing in western Germany building collapse",
+"url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+"at": "2026-12-29T03:20:50+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-29T04:19:56+00:00"
+},
+{
+"title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+"url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+"at": "2026-12-29T02:30:44+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-29T04:19:56+00:00"
+},
+{
+"title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+"url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+"at": "2026-12-29T02:11:39+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-29T04:19:56+00:00"
+},
+{
+"title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+"at": "2026-12-29T01:57:06+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-29T04:19:56+00:00"
+},
+{
+"title": "What does the US stand to gain from attacking Cuba?",
+"url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+"at": "2026-12-29T01:54:56+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-29T04:19:56+00:00"
+},
+{
+"title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+"url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+"at": "2026-12-29T00:56:13+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-29T04:19:56+00:00"
+},
+{
+"title": "Trump blames Cuba for funding Black Lives Matter protests",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+"at": "2026-12-29T00:18:06+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-29T04:19:56+00:00"
+},
+{
+"title": "Morocco’s Israel ties face public opposition over Gaza war",
+"url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+"at": "2026-12-29T00:11:14+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-29T04:19:56+00:00"
+},
+{
+"title": "Why did the US attack Cuba?",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+"at": "2026-12-29T00:09:28+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-29T04:19:56+00:00"
+},
+{
+"title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+"url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+"at": "2026-12-29T00:00:00+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-29T04:19:56+00:00"
+},
+{
+"title": "British couple imprisoned in Iran plead for international help",
+"url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+"at": "2026-12-28T23:34:13+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-29T04:19:56+00:00"
+},
+{
+"title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+"url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+"at": "2026-12-28T23:01:08+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-29T04:19:56+00:00"
+},
+{
+"title": "Why did Trump strike Cuba now?",
+"url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+"at": "2026-12-28T22:34:25+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-29T04:19:56+00:00"
+},
+{
 "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
 "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
 "at": "2026-12-28T21:59:32+00:00",
