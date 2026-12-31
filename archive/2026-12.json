@@ -2,6 +2,420 @@
 "month": "2026-12",
 "items": [
 {
+"title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+"url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+"at": "2026-12-31T10:21:51+00:00",
+"source": "BBC Africa",
+"tier": 2,
+"geo": "africa",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Official Bundesliga match ball set for Bayern Munich–Ajax clash in Nairobi",
+"url": "https://www.kbc.co.ke/official-bundesliga-match-ball-set-for-bayern-munich-ajax-clash-in-nairobi/",
+"at": "2026-12-31T10:20:46+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Somaliland’s ruling party ends congress with new leadership team",
+"url": "https://www.kbc.co.ke/hersi-ali-haji-hassan-was-re-elected-as-chairman/",
+"at": "2026-12-31T10:13:55+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Three suspects flee as police seize Sh11m drugs near Uganda border",
+"url": "https://capitalfm.africa/three-suspects-flee-as-police-seize-sh11m-drugs-near-uganda-border/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-31T10:11:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Over 60 feared killed by avalanche in Indian Kashmir",
+"url": "https://www.kbc.co.ke/over-60-feared-killed-by-avalanche-in-indian-kashmir/",
+"at": "2026-12-31T10:09:12+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
+"at": "2026-12-31T09:56:24+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "What’s next for the global economy in 2027?",
+"url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+"at": "2026-12-31T09:56:11+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+"at": "2026-12-31T09:51:41+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+"url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+"at": "2026-12-31T09:50:37+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Ex-Panama president hit with 10-year jail term for money laundering",
+"url": "https://www.kbc.co.ke/ex-panama-president-hit-with-10-year-jail-term-for-money-laundering/",
+"at": "2026-12-31T09:49:08+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Coast Police Commander warns officers against harassing law-abiding boda boda operators",
+"url": "https://www.kbc.co.ke/coast-police-commander-warns-officers-against-harassing-law-abiding-boda-boda-operators/",
+"at": "2026-12-31T09:32:56+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "DRC Ebola outbreak surpasses 14,000 cases as deaths rise to 7,184",
+"url": "https://www.kbc.co.ke/drc-ebola-outbreak-surpasses-14000-cases-as-deaths-rise-to-7184/",
+"at": "2026-12-31T09:30:13+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Guatemala receives final US deportees as 73,000 return in 2026",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
+"at": "2026-12-31T09:14:17+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "LIVE: At least 28 people dead as avalanche hits India-administered Kashmir",
+"url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+"at": "2026-12-31T09:03:59+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Pharmacists raise alarm over 'paper' staffing in county hospitals",
+"url": "https://www.standardmedia.co.ke/article/2001565161/pharmacists-raise-alarm-over-paper-staffing-in-county-hospitals",
+"at": "2026-12-31T09:00:22+00:00",
+"source": "The Standard",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "‘Don’t bite the hand that helped you rise’: Salasya warns Natembeya, Wamboka",
+"url": "https://capitalfm.africa/dont-bite-the-hand-that-helped-you-rise-salasya-warns-natembeya-wamboka/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-31T08:59:46+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Oil prices spike after reports Trump considering new strikes on Iran",
+"url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+"at": "2026-12-31T08:39:21+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Hezbollah protesters block roads near Lebanon’s central bank",
+"url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+"at": "2026-12-31T08:36:54+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Dozens killed after tour bus plunges down slope in Turkiye",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
+"at": "2026-12-31T08:30:17+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+"at": "2026-12-31T08:06:57+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Six motorcycle-riding suspects ambush phone delivery worker in Nairobi",
+"url": "https://capitalfm.africa/six-motorcycle-riding-suspects-ambush-phone-delivery-worker-in-nairobi/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-31T08:06:27+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Out of court settlements and lack of shelter amongst major gaps in the quest for justice for SGBV survivors in Kisii",
+"url": "https://capitalfm.africa/out-of-court-settlements-and-lack-of-shelter-amongst-major-gaps-in-the-quest-for-justice-for-sgbv-survivors-in-kisii/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-31T07:58:38+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
+"url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
+"at": "2026-12-31T07:55:36+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+"url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+"at": "2026-12-31T07:46:48+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Committee on Article 10 urges Kenyans to prioritise peace ahead of 2027 elections",
+"url": "https://capitalfm.africa/committee-on-article-10-urges-kenyans-to-prioritise-peace-ahead-of-2027-elections/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-31T07:43:11+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Transparency, preparedness key to Kenya’s successful containment of Ebola outbreak",
+"url": "https://www.kbc.co.ke/transparency-preparedness-key-to-kenyas-successful-containment-of-ebola-outbreak/",
+"at": "2026-12-31T07:27:15+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Who can hold the US accountable for the Havana strike?",
+"url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+"at": "2026-12-31T07:24:23+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+"url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+"at": "2026-12-31T07:17:31+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+"url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+"at": "2026-12-31T07:14:10+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Man United end year on a high as confidence returns with back-to-back wins",
+"url": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
+"at": "2026-12-31T07:10:20+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Shamans in Peru urge peace, warn of natural disasters in 2027",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
+"at": "2026-12-31T07:07:48+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026",
+"url": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
+"at": "2026-12-31T06:56:22+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Trump signs order banning money transfers to Somalia from or through US",
+"url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+"at": "2026-12-31T06:53:03+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Former Liberia vice-president ordered back to prison over drug charges",
+"url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+"at": "2026-12-31T06:48:52+00:00",
+"source": "BBC Africa",
+"tier": 2,
+"geo": "africa",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+"url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
+"at": "2026-12-31T06:48:30+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Why is Palestine uniting football’s fiercest rivals?",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
+"at": "2026-12-31T06:44:51+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Man convicted over Ksh2.2M elephant tusks in Isiolo",
+"url": "https://www.kbc.co.ke/man-convicted-over-ksh2-2m-elephant-tusks-in-isiolo/",
+"at": "2026-12-31T06:37:24+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "I study war for a living. Here’s why I’m hopeful about 2027",
+"url": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
+"at": "2026-12-31T06:35:08+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Cuba is no Venezuela",
+"url": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss",
+"at": "2026-12-31T06:28:33+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Muturi demands free water for slums as Nairobi water crisis deepens",
+"url": "https://capitalfm.africa/muturi-demands-free-water-for-slums-as-nairobi-water-crisis-deepens/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-31T06:27:39+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+"at": "2026-12-31T06:24:18+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+"url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+"at": "2026-12-31T06:01:34+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Kenya’s annual inflation rises to 7.7pc in December 2026",
+"url": "https://capitalfm.africa/kenyas-annual-inflation-rises-to-7-7pc-in-december-2026/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-31T05:08:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "US blocks money transfers to Somalia over terrorism financing concerns",
+"url": "https://capitalfm.africa/us-blocks-money-transfers-to-somalia-over-terrorism-financing-concerns/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-31T04:54:38+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "US strips Kenyan-born former Marine of citizenship over indecent images of minors",
+"url": "https://capitalfm.africa/us-strips-kenyan-born-former-marine-of-citizenship-over-indecent-images-of-minors/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-31T04:10:20+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
+"title": "Police promise tight security as Gusii Fest targets 10,000 revellers",
+"url": "https://capitalfm.africa/police-promise-tight-security-as-gusii-fest-targets-10000-revellers/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2026-12-31T03:30:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2026-12-31T10:28:25+00:00"
+},
+{
 "title": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
 "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
 "at": "2026-12-31T02:33:12+00:00",
