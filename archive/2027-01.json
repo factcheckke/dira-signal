@@ -2,6 +2,267 @@
 "month": "2027-01",
 "items": [
 {
+"title": "IPOA launches probe into fatal shooting of Beverly Awuor murder suspect",
+"url": "https://www.kbc.co.ke/ipoa-launches-probe-into-fatal-shooting-of-beverly-awuor-murder-suspect/",
+"at": "2027-01-02T07:39:01+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Beverly Awuor murder: IPOA probes fatal shooting of prime murder suspect",
+"url": "https://capitalfm.africa/beverly-awuor-murder-ipoa-probes-fatal-shooting-of-prime-murder-suspect/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2027-01-02T07:34:03+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+"url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
+"at": "2027-01-02T07:13:47+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "British Airways cancels flights to Middle East airports",
+"url": "https://www.kbc.co.ke/british-airways-cancels-flights-to-middle-east-airports/",
+"at": "2027-01-02T07:05:46+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+"url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+"at": "2027-01-02T07:00:26+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+"url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+"at": "2027-01-02T07:00:06+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Trump wants all of Latin America to do as he says",
+"url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+"at": "2027-01-02T06:55:13+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Mudavadi rallies Western Kenya behind Ruto’s second term bid",
+"url": "https://www.kbc.co.ke/mudavadi-rallies-western-kenya-behind-rutos-second-term-bid/",
+"at": "2027-01-02T06:52:38+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Dubai confirms one death after air-defence interception",
+"url": "https://capitalfm.africa/dubai-confirms-one-death-after-air-defence-interception/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2027-01-02T06:42:41+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Government Disburses KSh46 Billion to Public Schools Ahead of 2027 Academic Year",
+"url": "https://capitalfm.africa/government-disburses-ksh46-billion-to-public-schools-ahead-of-2027-academic-year/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2027-01-02T06:13:48+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+"url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+"at": "2027-01-02T06:01:19+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+"url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+"at": "2027-01-02T05:59:33+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Why did Trump attack Iran now?",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+"at": "2027-01-02T05:47:36+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Lamine Yamal available for Barcelona derby after month out with injury",
+"url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+"at": "2027-01-02T05:37:43+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "UAE Airspace Closure Triggers Fresh Travel Disruptions",
+"url": "https://capitalfm.africa/uae-airspace-closure-triggers-fresh-travel-disruptions/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2027-01-02T05:31:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "US raises UAE travel warning a highest level over Iran threats",
+"url": "https://capitalfm.africa/us-raises-uae-travel-warning-a-highest-level-over-iran-threats/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2027-01-02T04:55:07+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "US drops ‘Mother of All Bombs’ on Iran as joint strikes with Israel target multiple cities; Tehran vows crushing retaliation",
+"url": "https://capitalfm.africa/us-drops-mother-of-all-bombs-on-iran-as-joint-strikes-with-israel-target-multiple-cities-tehran-vows-crushing-retaliation/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2027-01-02T04:41:20+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Nowhere to hide? How President Ruto was cornered by journalists in New Year's Eve interview",
+"url": "https://www.standardmedia.co.ke/article/2001565217/nowhere-to-hide-how-president-ruto-was-cornered-by-journalists-in-new-year-s-eve-interview",
+"at": "2027-01-02T04:40:00+00:00",
+"source": "The Standard",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "US and Israel attack Iran again: What we know so far",
+"url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+"at": "2027-01-02T04:35:53+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Eyewitness captures moment US-Israel strike hits Iran",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+"at": "2027-01-02T04:03:12+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "US-Israel strikes target Iran’s supreme leader and other officials",
+"url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+"at": "2027-01-02T03:52:07+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Sechere backs grassroots football with donation to PK Salasya Classic Cup",
+"url": "https://capitalfm.africa/sechere-backs-grassroots-football-with-donation-to-pk-salasya-classic-cup/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2027-01-02T03:41:23+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Police recover 200 stolen sheep and goats in Nachu",
+"url": "https://capitalfm.africa/police-recover-200-stolen-sheep-and-goats-in-nachu/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+"at": "2027-01-02T03:17:00+00:00",
+"source": "Capital FM",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+"at": "2027-01-02T02:47:19+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+"url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+"at": "2027-01-02T02:43:38+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+"url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+"at": "2027-01-02T02:06:00+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+"at": "2027-01-02T01:30:16+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+"at": "2027-01-02T01:29:08+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
+"title": "California hit by flash floods on New Year’s Day",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+"at": "2027-01-02T01:07:09+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T07:52:06+00:00"
+},
+{
 "title": "Uganda’s Mount Elgon families fight to keep their land",
 "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
 "at": "2027-01-02T00:55:24+00:00",
