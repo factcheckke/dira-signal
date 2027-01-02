@@ -2,6 +2,150 @@
 "month": "2027-01",
 "items": [
 {
+"title": "Uganda’s Mount Elgon families fight to keep their land",
+"url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+"at": "2027-01-02T00:55:24+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
+"title": "Explosions reported in Tel Aviv and Jerusalem",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+"at": "2027-01-02T00:24:43+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
+"title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+"url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+"at": "2027-01-02T00:00:00+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
+"title": "Trump says US and Israel have resumed strikes on Iran",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+"at": "2027-01-01T23:42:40+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
+"title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+"url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+"at": "2027-01-01T23:37:25+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
+"title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+"url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+"at": "2027-01-01T23:32:57+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
+"title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+"url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+"at": "2027-01-01T23:14:56+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
+"title": "UK migrant crossings fall to lowest level in six years in 2026",
+"url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+"at": "2027-01-01T22:52:42+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
+"title": "Did Iran supply Cuba with drones? What we know about US claims",
+"url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+"at": "2027-01-01T22:32:50+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
+"title": "Several injured after truck explodes in New York",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+"at": "2027-01-01T21:49:52+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
+"title": "New year storm hits California",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+"at": "2027-01-01T21:46:06+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
+"title": "French police investigate new year explosion that injured dozens",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+"at": "2027-01-01T21:27:54+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
+"title": "Inside Ruto's tense New Year's Eve interview with journalists",
+"url": "https://www.standardmedia.co.ke/article/2001565217/inside-ruto-s-tense-new-year-s-eve-interview-with-journalists",
+"at": "2027-01-01T21:00:00+00:00",
+"source": "The Standard",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
+"title": "Usawa ni Sawa tournament semis set for Saturday in Embakasi East",
+"url": "https://www.kbc.co.ke/usawa-ni-sawa-tournament-semis-set-for-saturday-in-embakasi-east/",
+"at": "2027-01-01T20:44:57+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
+"title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+"at": "2027-01-01T20:41:10+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
+"title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+"url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+"at": "2027-01-01T20:18:34+00:00",
+"source": "Al Jazeera",
+"tier": 2,
+"geo": "world",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
 "title": "Thousands take part in Dutch new year dive into sea",
 "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
 "at": "2027-01-01T20:00:43+00:00",
@@ -18,6 +162,15 @@
 "tier": 2,
 "geo": "world",
 "seen": "2027-01-01T20:15:36+00:00"
+},
+{
+"title": "Ruto announces Ksh46B school capitation ahead of reopening",
+"url": "https://www.kbc.co.ke/ruto-announces-ksh46b-school-capitation-ahead-of-reopening/",
+"at": "2027-01-01T19:36:26+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T01:17:15+00:00"
 },
 {
 "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
@@ -173,6 +326,15 @@
 "seen": "2027-01-01T20:15:36+00:00"
 },
 {
+"title": "Kenya launches first-ever FIA driver licensing app",
+"url": "https://www.kbc.co.ke/kenya-launches-first-ever-fia-driver-licensing-app/",
+"at": "2027-01-01T15:06:43+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
 "title": "Kenyans usher in 2027 with celebrations, calls for peaceful elections",
 "url": "https://www.standardmedia.co.ke/article/2001565212/kenyans-usher-in-2027-with-celebrations-calls-for-peaceful-elections",
 "at": "2027-01-01T15:06:00+00:00",
@@ -218,6 +380,15 @@
 "seen": "2027-01-01T20:15:36+00:00"
 },
 {
+"title": "Brace for dry weather conditions in January to February",
+"url": "https://www.kbc.co.ke/brace-for-dry-weather-conditions-in-january-to-february/",
+"at": "2027-01-01T14:22:09+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T01:17:15+00:00"
+},
+{
 "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
 "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
 "at": "2027-01-01T14:16:47+00:00",
@@ -225,6 +396,15 @@
 "tier": 2,
 "geo": "world",
 "seen": "2027-01-01T20:15:36+00:00"
+},
+{
+"title": "SHA reassures Kenyans of continued access to healthcare amid new contracting cycle",
+"url": "https://www.kbc.co.ke/sha-reassures-kenyans-of-continued-access-to-healthcare-amid-new-contracting-cycle/",
+"at": "2027-01-01T14:16:35+00:00",
+"source": "KBC",
+"tier": 2,
+"geo": "kenya",
+"seen": "2027-01-02T01:17:15+00:00"
 },
 {
 "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
